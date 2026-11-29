@@ -408,6 +408,22 @@ ul { margin: 0; padding: 0; list-style: none; }
 .toast.is-success { border-left-color: var(--success); }
 .toast.is-error { border-left-color: var(--error); }
 
+.cookie-banner {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 2100;
+  background: rgba(12, 22, 32, .97); color: rgba(255,255,255,.88);
+  border-top: 1px solid rgba(255,255,255,.1);
+  padding: 1rem 0; box-shadow: 0 -12px 32px rgba(12,22,32,.28);
+}
+.cookie-banner[hidden] { display: none !important; }
+.cookie-banner-inner {
+  width: min(100% - 2rem, var(--max)); margin-inline: auto;
+  display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between;
+}
+.cookie-banner p { margin: 0; max-width: 46rem; font-size: .95rem; line-height: 1.55; }
+.cookie-banner a { color: var(--copper-light); }
+.cookie-banner a:hover { color: #fff; }
+.cookie-banner-actions { display: flex; gap: .75rem; flex-shrink: 0; }
+
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .75s var(--ease), transform .75s var(--ease); }
 .reveal.is-visible { opacity: 1; transform: none; }
 

@@ -149,7 +149,7 @@
   <div class="page-hero-content">
     <p class="eyebrow" style="color:var(--copper-light);">Enquiries</p>
     <h1>Discuss Your Project</h1>
-    <p>Share a few details about your building or construction-related project. Required fields are marked.</p>
+    <p>Share a few details about your building project or consulting needs. Required fields are marked.</p>
   </div>
 </section>
 
@@ -189,10 +189,12 @@
             <label for="project_type">Type of Project <span class="req">*</span></label>
             <select id="project_type" name="project_type" required>
               <option value="">Select project type</option>
+              <option>Building Project</option>
               <option>Building Consulting</option>
               <option>Construction Consulting</option>
               <option>Project Planning</option>
               <option>Development</option>
+              <option>General Consulting</option>
               <option>Other</option>
             </select>
             <div class="error-text" aria-live="polite"></div>
@@ -261,6 +263,14 @@
     </div>
   </footer>
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie notice" hidden>
+    <div class="cookie-banner-inner">
+      <p>We use essential cookies to run this website and remember your preferences. See our <a href="/privacy-policy">Privacy Policy</a> for details.</p>
+      <div class="cookie-banner-actions">
+        <button type="button" class="btn btn-copper btn-sm" data-cookie-accept>Accept</button>
+      </div>
+    </div>
+  </div>
   <script src="/assets/js/main.js" defer></script>
 </body>
 </html>

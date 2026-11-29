@@ -33,7 +33,7 @@ require __DIR__ . '/includes/header.php';
   <div class="page-hero-content">
     <p class="eyebrow" style="color:var(--copper-light);">Services</p>
     <h1>Building &amp; Construction Consulting</h1>
-    <p>Consulting support for planning, advisory, review, and development-related project discussions.</p>
+    <p>Support for building projects and construction consulting — including planning, advisory, review, and development-related discussions.</p>
   </div>
 </section>
 

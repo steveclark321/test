@@ -28,6 +28,14 @@
     </div>
   </footer>
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie notice" hidden>
+    <div class="cookie-banner-inner">
+      <p>We use essential cookies to run this website and remember your preferences. See our <a href="/privacy-policy">Privacy Policy</a> for details.</p>
+      <div class="cookie-banner-actions">
+        <button type="button" class="btn btn-copper btn-sm" data-cookie-accept>Accept</button>
+      </div>
+    </div>
+  </div>
   <script src="/assets/js/main.js" defer></script>
 </body>
 </html>

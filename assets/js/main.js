@@ -149,4 +149,16 @@
   document.querySelectorAll("form[data-ajax='true']").forEach((form) => {
     form.addEventListener("submit", (e) => { e.preventDefault(); submitForm(form); });
   });
+
+  const cookieKey = "kbc_cookie_consent";
+  const cookieBanner = document.getElementById("cookie-banner");
+  if (cookieBanner) {
+    let consent = null;
+    try { consent = localStorage.getItem(cookieKey); } catch (_) {}
+    if (!consent) cookieBanner.hidden = false;
+    cookieBanner.querySelector("[data-cookie-accept]")?.addEventListener("click", () => {
+      try { localStorage.setItem(cookieKey, "accepted"); } catch (_) {}
+      cookieBanner.hidden = true;
+    });
+  }
 })();

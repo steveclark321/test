@@ -15,7 +15,7 @@ require __DIR__ . '/includes/header.php';
   <div class="page-hero-content">
     <p class="eyebrow" style="color:var(--copper-light);">Enquiries</p>
     <h1>Discuss Your Project</h1>
-    <p>Share a few details about your building or construction-related project. Required fields are marked.</p>
+    <p>Share a few details about your building project or consulting needs. Required fields are marked.</p>
   </div>
 </section>
 
@@ -55,10 +55,12 @@ require __DIR__ . '/includes/header.php';
             <label for="project_type">Type of Project <span class="req">*</span></label>
             <select id="project_type" name="project_type" required>
               <option value="">Select project type</option>
+              <option>Building Project</option>
               <option>Building Consulting</option>
               <option>Construction Consulting</option>
               <option>Project Planning</option>
               <option>Development</option>
+              <option>General Consulting</option>
               <option>Other</option>
             </select>
             <div class="error-text" aria-live="polite"></div>

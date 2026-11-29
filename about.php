@@ -25,9 +25,9 @@ require __DIR__ . '/includes/header.php';
       <div class="copy reveal">
         <p class="eyebrow">Our Company</p>
         <h2>Built Around Clear Thinking and Careful Conversation</h2>
-        <p>KEANE BUILDER CONSULTING LLC operates from Lake Worth, Florida, serving clients who need professional guidance related to building, construction planning, and property development discussions.</p>
-        <p>We exist to give clients a reliable place to start — a consulting relationship focused on organizing information, clarifying priorities, and helping projects move forward with greater confidence.</p>
-        <p>Whether you are evaluating a new build, reviewing project materials, or simply trying to understand what questions to ask next, our role is to bring structure and perspective to the conversation.</p>
+        <p>KEANE BUILDER CONSULTING LLC operates from Lake Worth, Florida, serving clients who need support with building projects and construction consulting discussions.</p>
+        <p>We give clients a reliable place to start — whether the focus is a building opportunity, construction planning, or a broader consulting conversation around priorities and next steps.</p>
+        <p>If you are evaluating a new build, reviewing project materials, or deciding what questions to ask next, our role is to bring structure and perspective to that conversation.</p>
       </div>
       <div class="media-frame reveal">
         <img src="/assets/images/consulting.jpg" alt="Professional office environment for consulting work" width="1600" height="1067" loading="lazy">

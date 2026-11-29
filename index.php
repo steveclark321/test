@@ -19,7 +19,7 @@ require_once __DIR__ . '/includes/site-config.php';
   <div class="hero-content">
     <p class="hero-kicker">KEANE BUILDER CONSULTING</p>
     <h1>Building Better Decisions. Creating Stronger Foundations.</h1>
-    <p>Professional building and construction consulting for clients who need clear guidance, careful planning, and a structured approach to project development.</p>
+    <p>Building guidance and construction consulting for clients who need clear advice, careful planning, and a structured approach to project development.</p>
     <div class="hero-actions">
       <a class="btn btn-copper" href="/project-enquiries">Discuss Your Project</a>
       <a class="btn btn-outline" href="/services">Explore Our Services</a>
@@ -42,8 +42,8 @@ require_once __DIR__ . '/includes/site-config.php';
       <div class="copy reveal">
         <p class="eyebrow">Who We Are</p>
         <h2>Practical Insight. Professional Perspective.</h2>
-        <p>Keane Builder Consulting is a Lake Worth, Florida consulting business that works with individuals and organizations on building and construction-related projects.</p>
-        <p>Clients come to us when they need a clear sounding board — someone who can help organize project information, surface important considerations, and support more informed decisions as plans take shape.</p>
+        <p>Keane Builder Consulting is a Lake Worth, Florida business focused on both building-related guidance and construction consulting for individuals and organizations.</p>
+        <p>Whether you are evaluating a building project or need consulting support around planning and next steps, we help organize project information, surface important considerations, and support more informed decisions.</p>
         <p style="margin-top:1.5rem;"><a class="btn btn-outline-dark" href="/about">About Our Company</a></p>
       </div>
       <div class="media-frame reveal">
