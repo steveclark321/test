@@ -20,6 +20,34 @@ require_once __DIR__ . '/includes/site-config.php';
   </div>
 </section>
 
+<section class="section section-muted">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Selected Work</p>
+      <h2>Featured Florida Project Partner</h2>
+    </div>
+    <?php foreach ($selected_work as $work): ?>
+    <article class="selected-work-card reveal">
+      <div class="selected-work-media">
+        <img src="<?= htmlspecialchars($work['image'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($work['alt'], ENT_QUOTES, 'UTF-8') ?>" width="1400" height="933" loading="lazy">
+      </div>
+      <div class="selected-work-copy">
+        <p class="eyebrow">Completed Work</p>
+        <h3><?= htmlspecialchars($work['client'], ENT_QUOTES, 'UTF-8') ?></h3>
+        <div class="selected-work-meta">
+          <span><?= htmlspecialchars($work['location'], ENT_QUOTES, 'UTF-8') ?></span>
+          <span><?= htmlspecialchars($work['focus'], ENT_QUOTES, 'UTF-8') ?></span>
+        </div>
+        <p><?= htmlspecialchars($work['summary'], ENT_QUOTES, 'UTF-8') ?></p>
+        <?php if (!empty($work['website'])): ?>
+        <p style="margin-top:1.25rem;"><a class="btn btn-outline-dark btn-sm" href="<?= htmlspecialchars($work['website'], ENT_QUOTES, 'UTF-8') ?>" target="_blank" rel="noopener">Davie Shoring Florida</a></p>
+        <?php endif; ?>
+      </div>
+    </article>
+    <?php endforeach; ?>
+  </div>
+</section>
+
 <section class="section">
   <div class="container">
     <div class="section-head reveal">

@@ -214,3 +214,16 @@ $gallery = [
         'title' => 'Site Progress',
     ],
 ];
+
+$selected_work = [
+    [
+        'client' => 'Davie Shoring Florida',
+        'location' => 'Arcadia, Florida',
+        'focus' => 'Home Elevation & Foundation',
+        'summary' => 'Selected construction and consulting support for Davie Shoring Florida, a home elevation and foundation specialist serving flood-prone communities across the state.',
+        'image' => '/assets/images/work-elevation.jpg',
+        'alt' => 'Home elevation and foundation construction support in Florida',
+        'website' => 'https://homeelevationexperts.com/',
+    ],
+];
+
