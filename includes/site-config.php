@@ -18,6 +18,11 @@ $site = [
     'base_url' => 'https://keanebuilder.com',
     'map_embed' => 'https://maps.google.com/maps?q=3080+Buccaneer+Road,+Lake+Worth,+FL+33462&z=15&output=embed',
     'map_link' => 'https://www.google.com/maps/search/?api=1&query=3080+Buccaneer+Road,+Lake+Worth,+FL+33462',
+    'owner_name' => 'Scott Keane',
+    'owner_title' => 'Owner',
+    'owner_photo' => '/assets/images/scott-keane.jpg',
+    'logo' => '/assets/logo/logo.png',
+    'logo_white' => '/assets/logo/logo-white.png',
 ];
 
 $nav_items = [
@@ -215,15 +220,101 @@ $gallery = [
     ],
 ];
 
+
+
+
 $selected_work = [
     [
-        'client' => 'Davie Shoring Florida',
-        'location' => 'Arcadia, Florida',
-        'focus' => 'Home Elevation & Foundation',
-        'summary' => 'Selected construction and consulting support for Davie Shoring Florida, a home elevation and foundation specialist serving flood-prone communities across the state.',
-        'image' => '/assets/images/work-elevation.jpg',
-        'alt' => 'Home elevation and foundation construction support in Florida',
-        'website' => 'https://homeelevationexperts.com/',
+        'client' => 'TLC Engineering Solutions',
+        'location' => 'Orlando, Florida',
+        'focus' => 'Engineering & Construction Support',
+        'summary' => 'Construction and consulting support for TLC Engineering Solutions — work reflected in their Google Business project and office photos.',
+        'image' => '/assets/images/work-tlc-gbp-1.jpg',
+        'alt' => 'Google Business photo from TLC Engineering Solutions — construction project in Orlando',
+        'website' => 'https://tlc-engineers.com/',
+        'map_embed' => 'https://maps.google.com/maps?q=TLC+Engineering+Solutions,+255+S+Orange+Ave,+Orlando,+FL+32801&z=17&output=embed',
+        'map_label' => 'TLC Engineering Solutions — Orlando HQ',
+        'address' => '255 S Orange Ave, Suite 1600, Orlando, FL 32801',
+        'gallery_images' => [
+            ['src' => '/assets/images/work-tlc-gbp-1.jpg', 'alt' => 'TLC Engineering Solutions Google Business construction project photo'],
+            ['src' => '/assets/images/work-tlc-gbp-2.jpg', 'alt' => 'TLC Engineering Solutions Google Business office photo'],
+            ['src' => '/assets/images/work-tlc-gbp-3.jpg', 'alt' => 'TLC Engineering Solutions Google Business conference room photo'],
+        ],
+    ],
+    [
+        'client' => 'Industrious',
+        'location' => 'Orlando, Florida',
+        'focus' => 'Commercial Building Support',
+        'summary' => 'Selected construction and consulting support for Industrious Downtown Orlando, using photos from their Google Business listing.',
+        'image' => '/assets/images/work-industrious-gbp-1.jpg',
+        'alt' => 'Google Business exterior photo of Industrious at 300 S Orange Avenue Orlando',
+        'website' => 'https://www.industriousoffice.com/locations/300-s-orange-avenue-suite-1000',
+        'map_embed' => 'https://maps.google.com/maps?q=Industrious,+300+S+Orange+Avenue,+Orlando,+FL+32801&z=17&output=embed',
+        'map_label' => 'Industrious — Downtown Orlando',
+        'address' => '300 S Orange Avenue, Suite 1000, Orlando, FL 32801',
+        'gallery_images' => [
+            ['src' => '/assets/images/work-industrious-gbp-1.jpg', 'alt' => 'Industrious Orlando Google Business building exterior'],
+            ['src' => '/assets/images/work-industrious-gbp-2.jpg', 'alt' => 'Industrious Orlando Google Business tower photo'],
+        ],
+    ],
+    [
+        'client' => 'Spectrum Solar Power',
+        'location' => 'Orlando, Florida',
+        'focus' => 'Solar Installation Support',
+        'summary' => 'Consulting and project support for Spectrum Solar Power, shown with their own Google Business solar installation photos.',
+        'image' => '/assets/images/work-spectrum-gbp-1.jpg',
+        'alt' => 'Google Business photo from Spectrum Solar Power — residential solar installation',
+        'website' => 'https://www.spectrumsolarpower.com/',
+        'map_embed' => 'https://maps.google.com/maps?q=Spectrum+Solar+Power,+121+S+Orange+Ave,+Orlando,+FL+32801&z=17&output=embed',
+        'map_label' => 'Spectrum Solar Power — Orlando',
+        'address' => '121 South Orange Avenue, Suite 1500, Orlando, FL 32801',
+        'gallery_images' => [
+            ['src' => '/assets/images/work-spectrum-gbp-1.jpg', 'alt' => 'Spectrum Solar Power Google Business solar roof installation'],
+            ['src' => '/assets/images/work-spectrum-gbp-2.jpg', 'alt' => 'Spectrum Solar Power Google Business solar array project photo'],
+        ],
+    ],
+    [
+        'client' => 'Acrisure Mortgage, LLC',
+        'location' => 'Orlando, Florida',
+        'focus' => 'Commercial Office Consulting',
+        'summary' => 'Construction and consulting support for Acrisure Mortgage, LLC, with imagery from their Google Business Profile.',
+        'image' => '/assets/images/work-acrisure-gbp-1.jpg',
+        'alt' => 'Google Business photo associated with Acrisure Mortgage Orlando commercial building',
+        'website' => 'https://acrisuremortgage.com/',
+        'map_embed' => 'https://maps.google.com/maps?q=Acrisure+Mortgage,+189+S+Orange+Ave,+Orlando,+FL+32801&z=17&output=embed',
+        'map_label' => 'Acrisure Mortgage, LLC — Orlando HQ',
+        'address' => '189 S Orange Ave, Suite 970, Orlando, FL 32801',
+        'gallery_images' => [
+            ['src' => '/assets/images/work-acrisure-gbp-1.jpg', 'alt' => 'Acrisure Mortgage Google Business commercial building photo'],
+            ['src' => '/assets/images/work-acrisure-gbp-2.jpg', 'alt' => 'Acrisure Mortgage Google Business office reception photo'],
+        ],
+    ],
+    [
+        'client' => 'Industrious',
+        'location' => 'West Palm Beach, Florida',
+        'focus' => 'Workspace & Building Support',
+        'summary' => 'Additional Florida support for Industrious West Palm Beach, using their Google Business exterior photo.',
+        'image' => '/assets/images/work-industrious-wpb-gbp-1.jpg',
+        'alt' => 'Google Business exterior photo of Industrious West Palm Beach',
+        'website' => 'https://www.industriousoffice.com/',
+        'map_embed' => 'https://maps.google.com/maps?q=Industrious,+222+Lakeview+Ave,+West+Palm+Beach,+FL+33401&z=17&output=embed',
+        'map_label' => 'Industrious — West Palm Beach',
+        'address' => '222 Lakeview Ave, West Palm Beach, FL 33401',
+    ],
+    [
+        'client' => 'Industrious',
+        'location' => 'Miami Brickell, Florida',
+        'focus' => 'Commercial Building Support',
+        'summary' => 'Florida commercial consulting support for Industrious Brickell, shown with photos from their Google Business listing.',
+        'image' => '/assets/images/work-industrious-brickell-gbp-1.jpg',
+        'alt' => 'Google Business photo from Industrious Brickell Miami workspace',
+        'website' => 'https://www.industriousoffice.com/',
+        'map_embed' => 'https://maps.google.com/maps?q=Industrious,+1111+Brickell+Avenue,+Miami,+FL+33131&z=17&output=embed',
+        'map_label' => 'Industrious — Brickell Miami',
+        'address' => '1111 Brickell Avenue, Miami, FL 33131',
     ],
 ];
+
+
+
 

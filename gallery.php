@@ -24,27 +24,46 @@ require_once __DIR__ . '/includes/site-config.php';
   <div class="container">
     <div class="section-head reveal">
       <p class="eyebrow">Selected Work</p>
-      <h2>Featured Florida Project Partner</h2>
+      <h2>Featured Florida Partners</h2>
+      <p class="lead">Photos from each partner's Google Business Profile on Google Maps.</p>
     </div>
-    <?php foreach ($selected_work as $work): ?>
-    <article class="selected-work-card reveal">
-      <div class="selected-work-media">
-        <img src="<?= htmlspecialchars($work['image'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($work['alt'], ENT_QUOTES, 'UTF-8') ?>" width="1400" height="933" loading="lazy">
-      </div>
-      <div class="selected-work-copy">
-        <p class="eyebrow">Completed Work</p>
-        <h3><?= htmlspecialchars($work['client'], ENT_QUOTES, 'UTF-8') ?></h3>
-        <div class="selected-work-meta">
-          <span><?= htmlspecialchars($work['location'], ENT_QUOTES, 'UTF-8') ?></span>
-          <span><?= htmlspecialchars($work['focus'], ENT_QUOTES, 'UTF-8') ?></span>
+    <div class="work-grid">
+      <?php foreach ($selected_work as $work): ?>
+      <article class="work-card reveal">
+        <div class="work-card-media">
+          <img src="<?= htmlspecialchars($work['image'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($work['alt'], ENT_QUOTES, 'UTF-8') ?>" width="1160" height="900" loading="lazy">
         </div>
-        <p><?= htmlspecialchars($work['summary'], ENT_QUOTES, 'UTF-8') ?></p>
-        <?php if (!empty($work['website'])): ?>
-        <p style="margin-top:1.25rem;"><a class="btn btn-outline-dark btn-sm" href="<?= htmlspecialchars($work['website'], ENT_QUOTES, 'UTF-8') ?>" target="_blank" rel="noopener">Davie Shoring Florida</a></p>
-        <?php endif; ?>
-      </div>
-    </article>
-    <?php endforeach; ?>
+        <div class="work-card-body">
+          <p class="eyebrow">Client</p>
+          <h3><?= htmlspecialchars($work['client'], ENT_QUOTES, 'UTF-8') ?></h3>
+          <div class="selected-work-meta">
+            <span><?= htmlspecialchars($work['location'], ENT_QUOTES, 'UTF-8') ?></span>
+            <span><?= htmlspecialchars($work['focus'], ENT_QUOTES, 'UTF-8') ?></span>
+          </div>
+          <p><?= htmlspecialchars($work['summary'], ENT_QUOTES, 'UTF-8') ?></p>
+          <?php if (!empty($work['address'])): ?>
+          <p class="form-hint"><?= htmlspecialchars($work['address'], ENT_QUOTES, 'UTF-8') ?></p>
+          <?php endif; ?>
+          <?php if (!empty($work['map_embed'])): ?>
+          <div class="work-card-map">
+            <iframe title="<?= htmlspecialchars($work['client'] . ' Google Map', ENT_QUOTES, 'UTF-8') ?>" src="<?= htmlspecialchars($work['map_embed'], ENT_QUOTES, 'UTF-8') ?>" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+          <?php endif; ?>
+          <?php if (!empty($work['gallery_images']) && count($work['gallery_images']) > 1): ?>
+          <div class="work-card-photos">
+            <?php foreach ($work['gallery_images'] as $photo): ?>
+            <img src="<?= htmlspecialchars($photo['src'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($photo['alt'], ENT_QUOTES, 'UTF-8') ?>" width="800" height="600" loading="lazy">
+            <?php endforeach; ?>
+          </div>
+          <?php endif; ?>
+
+          <?php if (!empty($work['website'])): ?>
+          <p><a class="text-link" href="<?= htmlspecialchars($work['website'], ENT_QUOTES, 'UTF-8') ?>" target="_blank" rel="noopener">Visit client website</a></p>
+          <?php endif; ?>
+        </div>
+      </article>
+      <?php endforeach; ?>
+    </div>
   </div>
 </section>
 

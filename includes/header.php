@@ -37,7 +37,19 @@ $org_schema = [
     'email' => $site['email'],
     'telephone' => '+1' . $site['phone_raw'],
     'image' => rtrim($site['base_url'], '/') . '/assets/images/hero.jpg',
-    'logo' => rtrim($site['base_url'], '/') . '/assets/logo/logo.svg',
+    'logo' => rtrim($site['base_url'], '/') . '/assets/logo/logo.png',
+    'founder' => [
+        '@type' => 'Person',
+        'name' => 'Scott Keane',
+        'jobTitle' => 'Owner',
+        'image' => rtrim($site['base_url'], '/') . '/assets/images/scott-keane.jpg',
+    ],
+    'employee' => [
+        '@type' => 'Person',
+        'name' => 'Scott Keane',
+        'jobTitle' => 'Owner',
+        'image' => rtrim($site['base_url'], '/') . '/assets/images/scott-keane.jpg',
+    ],
     'description' => 'Construction, consulting, and HVAC project support based in Lake Worth, Florida.',
     'address' => [
         '@type' => 'PostalAddress',
@@ -141,8 +153,8 @@ if (!empty($page_schema) && is_array($page_schema)) {
   <meta name="twitter:image" content="<?= htmlspecialchars($og_image, ENT_QUOTES, 'UTF-8') ?>">
   <meta name="twitter:image:alt" content="<?= htmlspecialchars($og_image_alt, ENT_QUOTES, 'UTF-8') ?>">
 
-  <link rel="icon" href="/assets/logo/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/assets/logo/favicon.svg">
+  <link rel="icon" href="/assets/logo/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -157,8 +169,8 @@ if (!empty($page_schema) && is_array($page_schema)) {
   <header class="site-header<?= $header_transparent ? ' is-transparent' : '' ?>" id="top">
     <div class="header-inner">
       <a class="brand" href="/" aria-label="Keane Builder Consulting home">
-        <img src="/assets/logo/logo-white.svg" alt="Keane Builder Consulting" width="240" height="42" class="brand-logo brand-logo-light">
-        <img src="/assets/logo/logo.svg" alt="" width="240" height="42" class="brand-logo brand-logo-dark" aria-hidden="true">
+        <img src="/assets/logo/logo-white.png" alt="Keane Builder Consulting" width="88" height="88" class="brand-logo brand-logo-light">
+        <img src="/assets/logo/logo.png" alt="" width="88" height="88" class="brand-logo brand-logo-dark" aria-hidden="true">
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
         <span></span><span></span><span></span>

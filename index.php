@@ -42,12 +42,13 @@ require_once __DIR__ . '/includes/site-config.php';
       <div class="copy reveal">
         <p class="eyebrow">Who We Are</p>
         <h2>Built for Construction &amp; Consulting Work</h2>
-        <p>Keane Builder Consulting serves clients who need more than a single specialty. We work across construction project support, professional consulting conversations, and HVAC-related planning.</p>
+        <p>Led by owner <strong>Scott Keane</strong>, Keane Builder Consulting serves clients who need more than a single specialty. We work across construction project support, professional consulting conversations, and HVAC-related planning.</p>
         <p>From organizing a building project to advising on next steps or discussing mechanical comfort systems, we help keep decisions clear and practical.</p>
         <p style="margin-top:1.5rem;"><a class="btn btn-outline-dark" href="/about">About Our Company</a></p>
       </div>
-      <div class="media-frame reveal">
-        <img src="/assets/images/architecture.jpg" alt="Architectural structure and building form" width="1600" height="1067" loading="lazy">
+      <div class="media-frame reveal owner-home-photo">
+        <img src="/assets/images/scott-keane.jpg" alt="Scott Keane, owner of Keane Builder Consulting" width="1024" height="682" loading="lazy">
+        <p class="owner-caption"><strong>Scott Keane</strong> — Owner</p>
       </div>
     </div>
   </div>
@@ -82,28 +83,46 @@ require_once __DIR__ . '/includes/site-config.php';
   <div class="container">
     <div class="section-head reveal">
       <p class="eyebrow">Selected Work</p>
-      <h2>Jobs Completed With Florida Partners</h2>
-      <p class="lead">A few projects we can show publicly. More client work can be added as approvals come in.</p>
+      <h2>Florida Partners We Have Worked With</h2>
+      <p class="lead">A growing set of construction and consulting jobs across Florida — with photos from each company's Google Business listing.</p>
     </div>
-    <?php foreach ($selected_work as $work): ?>
-    <article class="selected-work-card reveal">
-      <div class="selected-work-media">
-        <img src="<?= htmlspecialchars($work['image'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($work['alt'], ENT_QUOTES, 'UTF-8') ?>" width="1400" height="933" loading="lazy">
-      </div>
-      <div class="selected-work-copy">
-        <p class="eyebrow">Featured Client</p>
-        <h3><?= htmlspecialchars($work['client'], ENT_QUOTES, 'UTF-8') ?></h3>
-        <div class="selected-work-meta">
-          <span><?= htmlspecialchars($work['location'], ENT_QUOTES, 'UTF-8') ?></span>
-          <span><?= htmlspecialchars($work['focus'], ENT_QUOTES, 'UTF-8') ?></span>
+    <div class="work-grid">
+      <?php foreach ($selected_work as $work): ?>
+      <article class="work-card reveal">
+        <div class="work-card-media">
+          <img src="<?= htmlspecialchars($work['image'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($work['alt'], ENT_QUOTES, 'UTF-8') ?>" width="1160" height="900" loading="lazy">
         </div>
-        <p><?= htmlspecialchars($work['summary'], ENT_QUOTES, 'UTF-8') ?></p>
-        <?php if (!empty($work['website'])): ?>
-        <p style="margin-top:1.25rem;"><a class="text-link" href="<?= htmlspecialchars($work['website'], ENT_QUOTES, 'UTF-8') ?>" target="_blank" rel="noopener">Visit client website</a></p>
-        <?php endif; ?>
-      </div>
-    </article>
-    <?php endforeach; ?>
+        <div class="work-card-body">
+          <p class="eyebrow">Client</p>
+          <h3><?= htmlspecialchars($work['client'], ENT_QUOTES, 'UTF-8') ?></h3>
+          <div class="selected-work-meta">
+            <span><?= htmlspecialchars($work['location'], ENT_QUOTES, 'UTF-8') ?></span>
+            <span><?= htmlspecialchars($work['focus'], ENT_QUOTES, 'UTF-8') ?></span>
+          </div>
+          <p><?= htmlspecialchars($work['summary'], ENT_QUOTES, 'UTF-8') ?></p>
+          <?php if (!empty($work['address'])): ?>
+          <p class="form-hint"><?= htmlspecialchars($work['address'], ENT_QUOTES, 'UTF-8') ?></p>
+          <?php endif; ?>
+          <?php if (!empty($work['map_embed'])): ?>
+          <div class="work-card-map">
+            <iframe title="<?= htmlspecialchars($work['client'] . ' Google Map', ENT_QUOTES, 'UTF-8') ?>" src="<?= htmlspecialchars($work['map_embed'], ENT_QUOTES, 'UTF-8') ?>" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+          <?php endif; ?>
+          <?php if (!empty($work['gallery_images']) && count($work['gallery_images']) > 1): ?>
+          <div class="work-card-photos">
+            <?php foreach ($work['gallery_images'] as $photo): ?>
+            <img src="<?= htmlspecialchars($photo['src'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($photo['alt'], ENT_QUOTES, 'UTF-8') ?>" width="800" height="600" loading="lazy">
+            <?php endforeach; ?>
+          </div>
+          <?php endif; ?>
+
+          <?php if (!empty($work['website'])): ?>
+          <p><a class="text-link" href="<?= htmlspecialchars($work['website'], ENT_QUOTES, 'UTF-8') ?>" target="_blank" rel="noopener">Visit client website</a></p>
+          <?php endif; ?>
+        </div>
+      </article>
+      <?php endforeach; ?>
+    </div>
   </div>
 </section>
 
