@@ -34,7 +34,7 @@ require_once __DIR__ . '/includes/site-config.php';
               <li><?= htmlspecialchars($item, ENT_QUOTES, 'UTF-8') ?></li>
             <?php endforeach; ?>
           </ul>
-          <a class="btn btn-copper" href="/project-enquiries">Submit a Project Enquiry</a>
+          <a class="text-link" href="/project-enquiries">Enquire about this service</a>
         </div>
       </article>
     <?php endforeach; ?>
@@ -45,7 +45,7 @@ require_once __DIR__ . '/includes/site-config.php';
   <div class="container reveal">
     <h2>Not Sure Which Service Fits?</h2>
     <p>Start with a conversation. Share a few details and we will help you find the right place to begin.</p>
-    <a class="btn btn-copper" href="/contact">Contact Our Team</a>
+    <a class="btn btn-copper" href="/project-enquiries">Discuss Your Project</a>
   </div>
 </section>
 

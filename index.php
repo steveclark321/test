@@ -66,8 +66,8 @@ require_once __DIR__ . '/includes/site-config.php';
         <div>
           <h3><?= htmlspecialchars($service['title'], ENT_QUOTES, 'UTF-8') ?></h3>
           <p><?= htmlspecialchars($service['short'], ENT_QUOTES, 'UTF-8') ?></p>
+          <a class="text-link" href="/services#<?= htmlspecialchars($service['id'], ENT_QUOTES, 'UTF-8') ?>">Learn more</a>
         </div>
-        <a class="text-link" href="/services#<?= htmlspecialchars($service['id'], ENT_QUOTES, 'UTF-8') ?>">Learn more</a>
       </article>
       <?php endforeach; ?>
     </div>

@@ -28,7 +28,7 @@ $services = [
         'title' => 'Building & Construction Consulting',
         'short' => 'Clear guidance for property owners and businesses navigating building and construction decisions.',
         'image' => '/assets/images/svc-building.jpg',
-        'alt' => 'Commercial building under construction',
+        'alt' => 'Active commercial construction site',
         'detail' => 'KEANE BUILDER CONSULTING LLC provides consulting support for clients who need a clear, organized perspective on building and construction matters. We help you frame the right questions, understand key considerations, and approach your project with greater clarity.',
         'involves' => [
             'Reviewing project goals, constraints, and priorities',
