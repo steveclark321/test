@@ -2,6 +2,7 @@
 $site = [
     'name' => 'KEANE BUILDER CONSULTING LLC',
     'short_name' => 'KEANE BUILDER',
+    'brand_name' => 'KEANE BUILDER CONSULTING',
     'tagline' => 'Building Better Decisions. Creating Stronger Foundations.',
     'email' => 'info@keanebuilderconsulting.com',
     'email_href' => 'mailto:info@keanebuilderconsulting.com',

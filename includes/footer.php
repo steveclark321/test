@@ -4,7 +4,7 @@
     <div class="footer-top">
       <div class="container footer-grid">
         <div class="footer-brand">
-          <img src="/assets/logo/logo-white.svg" alt="KEANE BUILDER CONSULTING LLC" width="250" height="44">
+          <img src="/assets/logo/logo-white.svg" alt="Keane Builder Consulting" width="250" height="44">
           <p>Building and construction consulting based in Lake Worth, Florida. We help clients approach project decisions with clarity, structure, and professional perspective.</p>
           <p class="footer-note">KEANE BUILDER CONSULTING LLC provides consulting and advisory support. Licensed design, engineering, contracting, inspection, and construction management services are provided by appropriately credentialed professionals when a project requires them.</p>
         </div>

@@ -14,8 +14,8 @@ require __DIR__ . '/includes/header.php';
   <div class="hero-overlay" aria-hidden="true"></div>
   <div class="page-hero-content">
     <p class="eyebrow" style="color:var(--copper-light);">About</p>
-    <h1>About KEANE BUILDER CONSULTING LLC</h1>
-    <p>A Florida consulting business dedicated to clear, practical conversations around building and construction projects.</p>
+    <h1>About Keane Builder Consulting</h1>
+    <p>KEANE BUILDER CONSULTING LLC — a Florida consulting business dedicated to clear, practical conversations around building and construction projects.</p>
   </div>
 </section>
 

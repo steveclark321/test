@@ -56,7 +56,7 @@ $website_schema = [
     '@context' => 'https://schema.org',
     '@type' => 'WebSite',
     '@id' => rtrim($site['base_url'], '/') . '/#website',
-    'name' => 'KEANE BUILDER CONSULTING LLC',
+    'name' => 'KEANE BUILDER CONSULTING',
     'url' => $site['base_url'],
     'publisher' => ['@id' => rtrim($site['base_url'], '/') . '/#business'],
     'inLanguage' => 'en-US',
@@ -126,7 +126,7 @@ if (!empty($page_schema) && is_array($page_schema)) {
   <meta property="og:description" content="<?= htmlspecialchars($page_description, ENT_QUOTES, 'UTF-8') ?>">
   <meta property="og:type" content="<?= htmlspecialchars($og_type, ENT_QUOTES, 'UTF-8') ?>">
   <meta property="og:url" content="<?= htmlspecialchars($canonical, ENT_QUOTES, 'UTF-8') ?>">
-  <meta property="og:site_name" content="KEANE BUILDER CONSULTING LLC">
+  <meta property="og:site_name" content="KEANE BUILDER CONSULTING">
   <meta property="og:locale" content="en_US">
   <meta property="og:image" content="<?= htmlspecialchars($og_image, ENT_QUOTES, 'UTF-8') ?>">
   <meta property="og:image:alt" content="<?= htmlspecialchars($og_image_alt, ENT_QUOTES, 'UTF-8') ?>">
@@ -154,8 +154,8 @@ if (!empty($page_schema) && is_array($page_schema)) {
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header<?= $header_transparent ? ' is-transparent' : '' ?>" id="top">
     <div class="header-inner">
-      <a class="brand" href="/" aria-label="KEANE BUILDER CONSULTING LLC home">
-        <img src="/assets/logo/logo-white.svg" alt="KEANE BUILDER CONSULTING LLC" width="240" height="42" class="brand-logo brand-logo-light">
+      <a class="brand" href="/" aria-label="Keane Builder Consulting home">
+        <img src="/assets/logo/logo-white.svg" alt="Keane Builder Consulting" width="240" height="42" class="brand-logo brand-logo-light">
         <img src="/assets/logo/logo.svg" alt="" width="240" height="42" class="brand-logo brand-logo-dark" aria-hidden="true">
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
