@@ -1,8 +1,11 @@
 <?php
-$page_title = 'About Us | KEANE BUILDER CONSULTING LLC';
-$page_description = 'About KEANE BUILDER CONSULTING LLC — building and construction consulting based in Lake Worth, Florida.';
+$page_title = 'About Us | Building Consulting Florida | KEANE BUILDER';
+$page_description = 'Learn about KEANE BUILDER CONSULTING LLC, a Lake Worth, Florida firm focused on building consulting, clear communication, and thoughtful construction project guidance.';
+$page_keywords = 'building consulting Florida, construction consulting Lake Worth FL, KEANE BUILDER CONSULTING LLC, Lake Worth construction consulting';
 $current_page = 'about';
 $canonical_path = '/about';
+$og_image_path = '/assets/images/modern-building.jpg';
+$og_image_alt = 'About KEANE BUILDER CONSULTING LLC in Lake Worth, Florida';
 require __DIR__ . '/includes/header.php';
 ?>
 

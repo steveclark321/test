@@ -1,8 +1,11 @@
 <?php
-$page_title = 'Project Enquiries | KEANE BUILDER CONSULTING LLC';
-$page_description = 'Submit a project enquiry to KEANE BUILDER CONSULTING LLC for building and construction consulting discussions in Lake Worth, Florida.';
+$page_title = 'Project Enquiries | Construction Consulting Lake Worth FL';
+$page_description = 'Submit a project enquiry to KEANE BUILDER CONSULTING LLC for construction consulting in Lake Worth, FL. Share your building project details to start a conversation.';
+$page_keywords = 'construction consulting Lake Worth FL, project enquiry, building consulting Florida, construction project advisory';
 $current_page = 'enquiries';
 $canonical_path = '/project-enquiries';
+$og_image_path = '/assets/images/development.jpg';
+$og_image_alt = 'Submit a construction consulting project enquiry';
 require __DIR__ . '/includes/header.php';
 ?>
 

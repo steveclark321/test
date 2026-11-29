@@ -1,8 +1,11 @@
 <?php
-$page_title = 'Our Approach | KEANE BUILDER CONSULTING LLC';
-$page_description = 'Learn how KEANE BUILDER CONSULTING LLC approaches building and construction consulting conversations from initial discussion through next steps.';
+$page_title = 'Our Approach | Construction Project Consulting Florida';
+$page_description = 'See how KEANE BUILDER CONSULTING LLC guides construction project consulting in Florida—from initial discussion and project understanding to consultation and next steps.';
+$page_keywords = 'construction project consulting, building project consulting, construction consulting Florida, project planning consulting Lake Worth';
 $current_page = 'approach';
 $canonical_path = '/our-approach';
+$og_image_path = '/assets/images/planning.jpg';
+$og_image_alt = 'Construction project consulting approach and planning process';
 require __DIR__ . '/includes/header.php';
 ?>
 

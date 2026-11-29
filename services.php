@@ -1,10 +1,30 @@
 <?php
-$page_title = 'Services | KEANE BUILDER CONSULTING LLC';
-$page_description = 'Building and construction consulting services from KEANE BUILDER CONSULTING LLC in Lake Worth, Florida.';
+$page_title = 'Construction Consulting Services | Lake Worth FL';
+$page_description = 'Explore building and construction consulting services in Lake Worth, FL: project planning, construction project advisory, development guidance, and project review.';
+$page_keywords = 'construction consulting services, building project consulting, construction project advisory, construction consulting Florida, Lake Worth FL';
 $current_page = 'services';
 $canonical_path = '/services';
-require __DIR__ . '/includes/header.php';
+$og_image_path = '/assets/images/structural.jpg';
+$og_image_alt = 'Construction consulting services from KEANE BUILDER CONSULTING LLC';
 require_once __DIR__ . '/includes/site-config.php';
+$page_schema = [
+    '@context' => 'https://schema.org',
+    '@type' => 'ItemList',
+    'name' => 'Construction Consulting Services',
+    'description' => 'Building and construction consulting services from KEANE BUILDER CONSULTING LLC in Lake Worth, Florida.',
+    'numberOfItems' => count($services),
+    'itemListElement' => [],
+];
+foreach ($services as $i => $service) {
+    $page_schema['itemListElement'][] = [
+        '@type' => 'ListItem',
+        'position' => $i + 1,
+        'name' => $service['title'],
+        'url' => $site['base_url'] . '/services#' . $service['id'],
+        'description' => $service['short'],
+    ];
+}
+require __DIR__ . '/includes/header.php';
 ?>
 
 <section class="page-hero">

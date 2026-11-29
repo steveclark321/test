@@ -1,8 +1,11 @@
 <?php
 $page_title = 'Terms of Use | KEANE BUILDER CONSULTING LLC';
-$page_description = 'Terms of Use for the KEANE BUILDER CONSULTING LLC website and online project enquiry forms.';
+$page_description = 'Terms of Use for the KEANE BUILDER CONSULTING LLC website, including enquiry forms and general website use from Lake Worth, Florida.';
+$page_keywords = 'KEANE BUILDER CONSULTING LLC terms of use, Lake Worth FL';
 $current_page = 'terms';
 $canonical_path = '/terms';
+$og_image_path = '/assets/images/architecture.jpg';
+$og_image_alt = 'Terms of use for KEANE BUILDER CONSULTING LLC';
 require __DIR__ . '/includes/header.php';
 ?>
 

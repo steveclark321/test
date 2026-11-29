@@ -1,8 +1,11 @@
 <?php
-$page_title = 'Contact Us | KEANE BUILDER CONSULTING LLC';
-$page_description = 'Contact KEANE BUILDER CONSULTING LLC in Lake Worth, Florida — email info@keanebuilderconsulting.com.';
+$page_title = 'Contact | Construction Consulting Lake Worth FL';
+$page_description = 'Contact KEANE BUILDER CONSULTING LLC in Lake Worth, Florida for building and construction consulting. Email info@keanebuilderconsulting.com.';
+$page_keywords = 'contact construction consulting Lake Worth FL, building consulting Florida, KEANE BUILDER CONSULTING LLC contact';
 $current_page = 'contact';
 $canonical_path = '/contact';
+$og_image_path = '/assets/images/building-detail.jpg';
+$og_image_alt = 'Contact KEANE BUILDER CONSULTING LLC in Lake Worth, Florida';
 require __DIR__ . '/includes/header.php';
 ?>
 

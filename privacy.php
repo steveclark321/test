@@ -1,8 +1,11 @@
 <?php
 $page_title = 'Privacy Policy | KEANE BUILDER CONSULTING LLC';
-$page_description = 'Privacy Policy for KEANE BUILDER CONSULTING LLC explaining how website and enquiry information is collected and used.';
+$page_description = 'Privacy Policy for KEANE BUILDER CONSULTING LLC explaining how website and project enquiry information is collected, used, and protected.';
+$page_keywords = 'KEANE BUILDER CONSULTING LLC privacy policy, Lake Worth FL';
 $current_page = 'privacy';
 $canonical_path = '/privacy-policy';
+$og_image_path = '/assets/images/office.jpg';
+$og_image_alt = 'Privacy policy for KEANE BUILDER CONSULTING LLC';
 require __DIR__ . '/includes/header.php';
 ?>
 
