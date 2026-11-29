@@ -50,7 +50,7 @@ require_once __DIR__ . '/includes/site-config.php';
       <p class="lead">Proposed service categories for building and construction-related discussions. Offerings can be refined as the business confirms its consulting scope.</p>
     </div>
     <div class="grid-3">
-      <?php foreach (array_slice($services, 0, 3) as $service): ?>
+      <?php foreach ($services as $service): ?>
       <article class="service-card reveal">
         <div class="service-card-media">
           <img src="<?= htmlspecialchars($service['image'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($service['alt'], ENT_QUOTES, 'UTF-8') ?>" width="800" height="500" loading="lazy">
@@ -94,7 +94,7 @@ require_once __DIR__ . '/includes/site-config.php';
       <div class="process-item reveal"><div class="process-num">03</div><div><h3>Consultation</h3><p>Discuss relevant options, priorities, and next steps.</p></div></div>
       <div class="process-item reveal"><div class="process-num">04</div><div><h3>Moving Forward</h3><p>Help the client understand the next stage of their project.</p></div></div>
     </div>
-    <p class="reveal" style="margin-top:2rem;"><a class="btn btn-copper" href="/our-approach">Start a Conversation</a></p>
+    <p class="reveal" style="margin-top:2rem;"><a class="btn btn-copper" href="/project-enquiries">Start a Conversation</a></p>
   </div>
 </section>
 

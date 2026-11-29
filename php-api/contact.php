@@ -24,5 +24,7 @@ $id = kbc_save_submission('contact', $clean);
 $lines = ["New contact message from the KEANE BUILDER CONSULTING LLC website.", '', 'Reference: ' . ($id ?? 'n/a'), ''];
 foreach ($fields as $key => $meta) $lines[] = $meta['label'] . ': ' . ($clean[$key] !== '' ? $clean[$key] : '—');
 $emailSent = kbc_send_notification('Contact Form — ' . $clean['subject'], implode("\n", $lines), ['name' => $clean['full_name'], 'email' => $clean['email']]);
-if (!$emailSent && $id === null) kbc_json_response(false, 'Unable to process your message right now. Please email info@keanebuilderconsulting.com.', 500);
+if (!$emailSent) {
+    kbc_json_response(false, 'Unable to process your message right now. Please email info@keanebuilderconsulting.com.', 500);
+}
 kbc_json_response(true, 'Thank you. Your message has been sent. We will get back to you soon.');

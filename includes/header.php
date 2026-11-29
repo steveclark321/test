@@ -22,6 +22,10 @@ $header_transparent = !empty($header_transparent);
   <meta property="og:url" content="<?= htmlspecialchars($canonical, ENT_QUOTES, 'UTF-8') ?>">
   <meta property="og:site_name" content="KEANE BUILDER CONSULTING LLC">
   <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="<?= htmlspecialchars(($site['base_url'] ?? '') . '/assets/images/hero.jpg', ENT_QUOTES, 'UTF-8') ?>">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="<?= htmlspecialchars($page_title, ENT_QUOTES, 'UTF-8') ?>">
+  <meta name="twitter:description" content="<?= htmlspecialchars($page_description, ENT_QUOTES, 'UTF-8') ?>">
   <link rel="icon" href="/assets/logo/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

@@ -1,21 +1,45 @@
 # KEANE BUILDER CONSULTING LLC
 
-Premium corporate website for KEANE BUILDER CONSULTING LLC — Lake Worth, Florida.
+Premium corporate website for KEANE BUILDER CONSULTING LLC — building and construction consulting based in Lake Worth, Florida.
 
-**Address:** 3080 Buccaneer Road, Lake Worth, FL 33462  
-**Email:** info@keanebuilderconsulting.com
+## Pages
 
-## Local development
+- `/` Home
+- `/about` About Us
+- `/services` Services
+- `/our-approach` Our Approach
+- `/project-enquiries` Project Enquiries
+- `/contact` Contact Us
+- `/privacy-policy` Privacy Policy
+- `/terms` Terms of Use
+
+## Shared hosting (cPanel)
+
+Upload the repository contents to `public_html`. Apache + PHP required for clean URLs and form endpoints.
+
+Configure optional settings in `php-api/config.php` (mail / webhook). Forms deliver to `info@keanebuilderconsulting.com`.
+
+Local preview:
 
 ```bash
 php -S 127.0.0.1:8080 router.php
 ```
 
-## Shared hosting (cPanel)
+## Vercel / GitHub
 
-Upload project files to `public_html`. Apache `.htaccess` provides clean URLs. Configure mail in `php-api/config.php` if needed.
+Static HTML is built into `public/` via:
 
-## Forms
+```bash
+npm run build
+```
 
-Enquiry and contact forms POST to `/api/enquiry` and `/api/contact`.
-On PHP hosting this maps to `php-api/`. On Vercel, Node handlers in `/api` deliver to `info@keanebuilderconsulting.com`.
+Serverless form handlers live in `/api`. Optional environment variables:
+
+- `CONTACT_EMAIL` (default: info@keanebuilderconsulting.com)
+- `RESEND_API_KEY` / `FROM_EMAIL` for Resend delivery
+- Without Resend, delivery uses FormSubmit (confirm the activation email once)
+
+## Brand
+
+Navy `#142435` · Charcoal `#202A32` · Warm white `#F7F7F4` · Copper `#B47A4C`  
+Fonts: Manrope (headings), DM Sans (body)

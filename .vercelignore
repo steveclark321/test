@@ -3,3 +3,5 @@ includes
 php-api
 *.php
 router.php
+.git
+README.md
