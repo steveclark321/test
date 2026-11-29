@@ -1,7 +1,10 @@
 #!/usr/bin/env node
 /**
- * Builds static HTML for Vercel (public/) and keeps root HTML copies
- * for dual deployment alongside the PHP shared-hosting sources.
+ * Builds static HTML for Vercel (public/) and root HTML copies
+ * for dual deployment alongside PHP shared-hosting sources.
+ *
+ * HTML filenames match clean URLs so Vercel cleanUrls works without rewrites:
+ * our-approach.html, project-enquiries.html, privacy-policy.html
  */
 const { execFileSync } = require('child_process');
 const fs = require('fs');
@@ -10,14 +13,15 @@ const path = require('path');
 const root = path.join(__dirname, '..');
 const publicDir = path.join(root, 'public');
 
+// [php source basename, html basename]
 const pages = [
   ['index', 'index'],
   ['about', 'about'],
   ['services', 'services'],
-  ['approach', 'approach'],
-  ['enquiries', 'enquiries'],
+  ['approach', 'our-approach'],
+  ['enquiries', 'project-enquiries'],
   ['contact', 'contact'],
-  ['privacy', 'privacy'],
+  ['privacy', 'privacy-policy'],
   ['terms', 'terms'],
 ];
 
@@ -57,7 +61,11 @@ if (usedPhp) {
       encoding: 'utf8',
       maxBuffer: 10 * 1024 * 1024,
     });
+    // Keep short aliases for local convenience + URL-matching names
     fs.writeFileSync(path.join(root, `${htmlName}.html`), out);
+    if (phpName !== htmlName) {
+      fs.writeFileSync(path.join(root, `${phpName}.html`), out);
+    }
     fs.writeFileSync(path.join(publicDir, `${htmlName}.html`), out);
   }
   console.log('Built HTML from PHP (root + public).');
@@ -77,6 +85,12 @@ copyDir(assetsSrc, assetsDest);
 
 for (const file of ['robots.txt', 'sitemap.xml']) {
   fs.copyFileSync(path.join(root, file), path.join(publicDir, file));
+}
+
+// Remove obsolete short-name pages from public that would confuse cleanUrls
+for (const obsolete of ['approach.html', 'enquiries.html', 'privacy.html']) {
+  const p = path.join(publicDir, obsolete);
+  if (fs.existsSync(p)) fs.unlinkSync(p);
 }
 
 console.log('Static build complete → public/');

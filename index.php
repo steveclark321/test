@@ -47,7 +47,7 @@ require_once __DIR__ . '/includes/site-config.php';
     <div class="section-head center reveal">
       <p class="eyebrow">What We Offer</p>
       <h2>Consulting Focus Areas</h2>
-      <p class="lead">Proposed service categories for building and construction-related discussions. Offerings can be refined as the business confirms its consulting scope.</p>
+      <p class="lead">Consulting support across building, planning, advisory, and development-related discussions.</p>
     </div>
     <div class="grid-3">
       <?php foreach ($services as $service): ?>

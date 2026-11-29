@@ -13,13 +13,13 @@ require_once __DIR__ . '/includes/site-config.php';
   <div class="page-hero-content">
     <p class="eyebrow" style="color:var(--copper-light);">Services</p>
     <h1>Building &amp; Construction Consulting Services</h1>
-    <p>Proposed consulting categories designed to support thoughtful project discussions. Service descriptions are editable as offerings are confirmed.</p>
+    <p>Consulting categories designed to support thoughtful building and construction project discussions.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <p class="lead reveal" style="max-width:44rem;margin-bottom:1rem;">These service descriptions outline how KEANE BUILDER CONSULTING LLC may support clients. They do not imply licensed contracting, engineering, architecture, inspection, or construction management services.</p>
+    <p class="lead reveal" style="max-width:44rem;margin-bottom:1rem;">The following outlines how KEANE BUILDER CONSULTING LLC can support clients. These consulting discussions do not replace licensed contracting, engineering, architecture, inspection, or construction management services.</p>
     <?php foreach ($services as $service): ?>
       <article class="service-block reveal" id="<?= htmlspecialchars($service['id'], ENT_QUOTES, 'UTF-8') ?>">
         <div class="service-block-media">

@@ -2,13 +2,10 @@
   "buildCommand": "node scripts/build-static.js",
   "outputDirectory": "public",
   "cleanUrls": true,
-  "rewrites": [
-    { "source": "/about", "destination": "/about.html" },
-    { "source": "/services", "destination": "/services.html" },
-    { "source": "/our-approach", "destination": "/approach.html" },
-    { "source": "/project-enquiries", "destination": "/enquiries.html" },
-    { "source": "/contact", "destination": "/contact.html" },
-    { "source": "/privacy-policy", "destination": "/privacy.html" },
-    { "source": "/terms", "destination": "/terms.html" }
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/approach", "destination": "/our-approach", "permanent": true },
+    { "source": "/enquiries", "destination": "/project-enquiries", "permanent": true },
+    { "source": "/privacy", "destination": "/privacy-policy", "permanent": true }
   ]
 }

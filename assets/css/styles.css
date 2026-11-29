@@ -98,6 +98,20 @@ ul { margin: 0; padding: 0; list-style: none; }
   content: ""; position: absolute; left: 0; right: 0; bottom: -.35rem; height: 2px; background: var(--copper);
 }
 .nav-cta a::after { display: none !important; }
+.primary-nav .nav-cta .btn,
+.primary-nav a.btn {
+  padding: .68rem 1.2rem;
+  font-size: .82rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--white);
+  line-height: 1.2;
+}
+.primary-nav .nav-cta .btn:hover,
+.primary-nav a.btn:hover {
+  color: var(--white);
+}
 .nav-toggle {
   display: none; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.25);
   background: transparent; border-radius: var(--radius); cursor: pointer; padding: 10px;
