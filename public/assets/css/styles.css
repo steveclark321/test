@@ -375,7 +375,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .site-footer { background: var(--navy-deep); color: rgba(255,255,255,.72); }
 .footer-top { padding: 4.25rem 0 3rem; }
-.footer-grid { display: grid; grid-template-columns: 1.45fr 1fr 1.15fr; gap: 2.25rem; }
+.footer-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 2.5rem; }
 .footer-brand p { margin: 1.1rem 0 0; max-width: 28rem; }
 .site-footer h3 { color: #fff; font-size: 1rem; margin-bottom: 1rem; letter-spacing: .04em; }
 .site-footer a { color: rgba(255,255,255,.72); text-decoration: none; }
