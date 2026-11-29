@@ -15,7 +15,7 @@ require __DIR__ . '/includes/header.php';
   <div class="page-hero-content">
     <p class="eyebrow" style="color:var(--copper-light);">Process</p>
     <h1>Our Approach</h1>
-    <p>A straightforward process that keeps project conversations organized from the first discussion through next steps.</p>
+    <p>A straightforward process for construction, consulting, and HVAC project conversations — from first discussion through next steps.</p>
   </div>
 </section>
 

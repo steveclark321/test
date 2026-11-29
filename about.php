@@ -15,7 +15,7 @@ require __DIR__ . '/includes/header.php';
   <div class="page-hero-content">
     <p class="eyebrow" style="color:var(--copper-light);">About</p>
     <h1>About Keane Builder Consulting</h1>
-    <p>KEANE BUILDER CONSULTING LLC — a Florida consulting business dedicated to clear, practical conversations around building and construction projects.</p>
+    <p>KEANE BUILDER CONSULTING LLC — a Florida company focused on construction, consulting, and HVAC project support.</p>
   </div>
 </section>
 
@@ -25,7 +25,7 @@ require __DIR__ . '/includes/header.php';
       <div class="copy reveal">
         <p class="eyebrow">Our Company</p>
         <h2>Built Around Clear Thinking and Careful Conversation</h2>
-        <p>KEANE BUILDER CONSULTING LLC operates from Lake Worth, Florida, serving clients who need support with building projects and construction consulting discussions.</p>
+        <p>KEANE BUILDER CONSULTING LLC operates from Lake Worth, Florida, serving clients who need construction support, consulting guidance, and HVAC-related project conversations.</p>
         <p>We give clients a reliable place to start — whether the focus is a building opportunity, construction planning, or a broader consulting conversation around priorities and next steps.</p>
         <p>If you are evaluating a new build, reviewing project materials, or deciding what questions to ask next, our role is to bring structure and perspective to that conversation.</p>
       </div>

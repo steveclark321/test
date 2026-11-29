@@ -1,11 +1,11 @@
 <?php
-$page_title = 'Construction Consulting Lake Worth FL | KEANE BUILDER CONSULTING LLC';
-$page_description = 'Construction consulting in Lake Worth, FL from KEANE BUILDER CONSULTING LLC. Building project consulting, planning support, and construction project advisory.';
-$page_keywords = 'construction consulting Lake Worth FL, building consulting Florida, construction consulting Florida, building project consulting, construction project advisory';
+$page_title = 'Construction, Consulting & HVAC | Lake Worth FL | Keane Builder';
+$page_description = 'Keane Builder Consulting in Lake Worth, FL — construction support, professional consulting, and HVAC project guidance for building owners and businesses.';
+$page_keywords = 'construction consulting Lake Worth FL, HVAC consulting Florida, building consulting, construction services Florida, Keane Builder Consulting';
 $current_page = 'home';
 $canonical_path = '/';
 $og_image_path = '/assets/images/hero.jpg';
-$og_image_alt = 'Commercial buildings representing construction consulting in Lake Worth, Florida';
+$og_image_alt = 'Construction, consulting, and HVAC services in Lake Worth, Florida';
 $header_transparent = true;
 require __DIR__ . '/includes/header.php';
 require_once __DIR__ . '/includes/site-config.php';
@@ -13,16 +13,16 @@ require_once __DIR__ . '/includes/site-config.php';
 
 <section class="hero" aria-label="Homepage hero">
   <div class="hero-media">
-    <img src="/assets/images/hero.jpg" alt="Modern commercial buildings in a professional development setting" width="2400" height="1600" fetchpriority="high">
+    <img src="/assets/images/hero.jpg" alt="Modern commercial construction and development" width="2400" height="1600" fetchpriority="high">
   </div>
   <div class="hero-overlay" aria-hidden="true"></div>
   <div class="hero-content">
     <p class="hero-kicker">KEANE BUILDER CONSULTING</p>
-    <h1>Building Better Decisions. Creating Stronger Foundations.</h1>
-    <p>Building guidance and construction consulting for clients who need clear advice, careful planning, and a structured approach to project development.</p>
+    <h1>Construction. Consulting. HVAC.</h1>
+    <p>A modern Florida firm helping clients move building projects forward — with construction support, clear consulting, and HVAC-related project guidance.</p>
     <div class="hero-actions">
       <a class="btn btn-copper" href="/project-enquiries">Discuss Your Project</a>
-      <a class="btn btn-outline" href="/services">Explore Our Services</a>
+      <a class="btn btn-outline" href="/gallery">View Gallery</a>
     </div>
     <p class="hero-location">Based in Lake Worth, Florida</p>
   </div>
@@ -41,9 +41,9 @@ require_once __DIR__ . '/includes/site-config.php';
     <div class="grid-2">
       <div class="copy reveal">
         <p class="eyebrow">Who We Are</p>
-        <h2>Practical Insight. Professional Perspective.</h2>
-        <p>Keane Builder Consulting is a Lake Worth, Florida business focused on both building-related guidance and construction consulting for individuals and organizations.</p>
-        <p>Whether you are evaluating a building project or need consulting support around planning and next steps, we help organize project information, surface important considerations, and support more informed decisions.</p>
+        <h2>Built for Construction &amp; Consulting Work</h2>
+        <p>Keane Builder Consulting serves clients who need more than a single specialty. We work across construction project support, professional consulting conversations, and HVAC-related planning.</p>
+        <p>From organizing a building project to advising on next steps or discussing mechanical comfort systems, we help keep decisions clear and practical.</p>
         <p style="margin-top:1.5rem;"><a class="btn btn-outline-dark" href="/about">About Our Company</a></p>
       </div>
       <div class="media-frame reveal">
@@ -55,49 +55,73 @@ require_once __DIR__ . '/includes/site-config.php';
 
 <section class="section section-muted">
   <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow">Services</p>
-      <h2>How We Support Your Project</h2>
-      <p class="lead">From early planning conversations to project review, we help clients approach building and construction decisions with greater clarity.</p>
+    <div class="section-head center reveal">
+      <p class="eyebrow">What We Handle</p>
+      <h2>Three Core Focus Areas</h2>
+      <p class="lead">Construction, consulting, and HVAC — connected under one professional team in Lake Worth, Florida.</p>
     </div>
-    <div class="featured-services">
-      <?php foreach (array_slice($services, 0, 3) as $service): ?>
-      <article class="featured-service reveal">
-        <div class="featured-service-media">
-          <img src="<?= htmlspecialchars($service['image'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($service['alt'], ENT_QUOTES, 'UTF-8') ?>" width="800" height="600" loading="lazy">
+    <div class="grid-3">
+      <?php foreach ($pillars as $pillar): ?>
+      <article class="service-card reveal">
+        <div class="service-card-media">
+          <img src="<?= htmlspecialchars($pillar['image'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($pillar['alt'], ENT_QUOTES, 'UTF-8') ?>" width="800" height="500" loading="lazy">
         </div>
-        <div>
-          <h3><?= htmlspecialchars($service['title'], ENT_QUOTES, 'UTF-8') ?></h3>
-          <p><?= htmlspecialchars($service['short'], ENT_QUOTES, 'UTF-8') ?></p>
-          <a class="text-link" href="/services#<?= htmlspecialchars($service['id'], ENT_QUOTES, 'UTF-8') ?>">Learn more</a>
+        <div class="service-card-body">
+          <h3><?= htmlspecialchars($pillar['title'], ENT_QUOTES, 'UTF-8') ?></h3>
+          <p><?= htmlspecialchars($pillar['short'], ENT_QUOTES, 'UTF-8') ?></p>
+          <a class="text-link" href="/services#<?= htmlspecialchars($pillar['id'] === 'construction' ? 'construction-services' : ($pillar['id'] === 'hvac' ? 'hvac-services' : 'building-consulting'), ENT_QUOTES, 'UTF-8') ?>">Learn more</a>
         </div>
       </article>
       <?php endforeach; ?>
     </div>
-    <p class="reveal" style="margin-top:2rem;"><a class="btn btn-outline-dark" href="/services">View All Services</a></p>
+    <p class="reveal" style="text-align:center;margin-top:2rem;"><a class="btn btn-outline-dark" href="/services">View All Services</a></p>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Gallery</p>
+      <h2>A Look at the Work We Support</h2>
+      <p class="lead">Construction sites, building systems, and consulting environments — the kind of projects clients bring to us.</p>
+    </div>
+    <div class="gallery-grid gallery-grid-home">
+      <?php foreach (array_slice($gallery, 0, 6) as $item): ?>
+      <figure class="gallery-item reveal" data-category="<?= htmlspecialchars($item['category'], ENT_QUOTES, 'UTF-8') ?>">
+        <div class="gallery-item-media">
+          <img src="<?= htmlspecialchars($item['image'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($item['alt'], ENT_QUOTES, 'UTF-8') ?>" width="1400" height="933" loading="lazy">
+        </div>
+        <figcaption>
+          <span class="gallery-cat"><?= htmlspecialchars($item['category'], ENT_QUOTES, 'UTF-8') ?></span>
+          <strong><?= htmlspecialchars($item['title'], ENT_QUOTES, 'UTF-8') ?></strong>
+        </figcaption>
+      </figure>
+      <?php endforeach; ?>
+    </div>
+    <p class="reveal" style="margin-top:2rem;"><a class="btn btn-outline-dark" href="/gallery">Open Full Gallery</a></p>
+  </div>
+</section>
+
+<section class="section section-navy">
+  <div class="container">
     <div class="section-head center reveal">
-      <p class="eyebrow">Our Standards</p>
-      <h2>A More Thoughtful Approach to Construction.</h2>
+      <p class="eyebrow" style="color:var(--copper-light);">Our Standards</p>
+      <h2>A Clear, Modern Way to Move Projects Forward</h2>
     </div>
     <div class="principle-row reveal">
-      <article class="principle"><div class="principle-icon">01</div><h3>Clear Communication</h3><p>Straightforward conversations that help you understand priorities, open questions, and practical next steps.</p></article>
+      <article class="principle"><div class="principle-icon">01</div><h3>Clear Communication</h3><p>Straightforward conversations across construction, consulting, and HVAC discussions.</p></article>
       <article class="principle"><div class="principle-icon">02</div><h3>Attention to Detail</h3><p>Careful review of project information so important considerations are identified early.</p></article>
-      <article class="principle"><div class="principle-icon">03</div><h3>Practical Perspective</h3><p>Grounded advice focused on usable insight — not complexity for its own sake.</p></article>
-      <article class="principle"><div class="principle-icon">04</div><h3>Professional Approach</h3><p>Organized, respectful engagement suited to property owners, developers, and business clients.</p></article>
+      <article class="principle"><div class="principle-icon">03</div><h3>Practical Perspective</h3><p>Grounded advice focused on usable next steps — not unnecessary complexity.</p></article>
+      <article class="principle"><div class="principle-icon">04</div><h3>Professional Approach</h3><p>Organized engagement for property owners, developers, and business clients.</p></article>
     </div>
-    <p class="reveal" style="text-align:center;margin-top:2.5rem;"><a class="btn btn-outline-dark" href="/our-approach">See How We Work</a></p>
+    <p class="reveal" style="text-align:center;margin-top:2.5rem;"><a class="btn btn-copper" href="/our-approach">See How We Work</a></p>
   </div>
 </section>
 
 <section class="cta-band">
   <div class="container reveal">
     <h2>Let's Talk About Your Next Project.</h2>
-    <p>Have a building or construction-related project in mind? Reach out and we will follow up to start the conversation.</p>
+    <p>Construction, consulting, or HVAC — reach out and we will follow up to start the conversation.</p>
     <a class="btn btn-copper" href="/contact">Contact Our Team</a>
   </div>
 </section>

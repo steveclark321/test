@@ -18,6 +18,7 @@ const pages = [
   ['index', 'index'],
   ['about', 'about'],
   ['services', 'services'],
+  ['gallery', 'gallery'],
   ['approach', 'our-approach'],
   ['enquiries', 'project-enquiries'],
   ['contact', 'contact'],

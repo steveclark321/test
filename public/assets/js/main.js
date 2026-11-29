@@ -150,6 +150,23 @@
     form.addEventListener("submit", (e) => { e.preventDefault(); submitForm(form); });
   });
 
+  const filters = document.querySelectorAll(".gallery-filter");
+  const galleryItems = document.querySelectorAll(".gallery-item[data-category]");
+  if (filters.length && galleryItems.length) {
+    filters.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filters.forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        const filter = btn.getAttribute("data-filter") || "all";
+        galleryItems.forEach((item) => {
+          const cat = item.getAttribute("data-category");
+          const show = filter === "all" || cat === filter;
+          item.classList.toggle("is-hidden", !show);
+        });
+      });
+    });
+  }
+
   const cookieKey = "kbc_cookie_consent";
   const cookieBanner = document.getElementById("cookie-banner");
   if (cookieBanner) {

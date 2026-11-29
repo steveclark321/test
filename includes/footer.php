@@ -5,8 +5,8 @@
       <div class="container footer-grid">
         <div class="footer-brand">
           <img src="/assets/logo/logo-white.svg" alt="Keane Builder Consulting" width="250" height="44">
-          <p>Building and construction consulting based in Lake Worth, Florida. We help clients approach project decisions with clarity, structure, and professional perspective.</p>
-          <p class="footer-note">KEANE BUILDER CONSULTING LLC provides consulting and advisory support. Licensed design, engineering, contracting, inspection, and construction management services are provided by appropriately credentialed professionals when a project requires them.</p>
+          <p>Construction, consulting, and HVAC support based in Lake Worth, Florida. We help clients move building projects forward with clarity and practical guidance.</p>
+          <p class="footer-note">KEANE BUILDER CONSULTING LLC provides construction, consulting, and HVAC-related project support. Licensed contracting, engineering, architecture, inspection, or specialized HVAC installation/service work is handled by appropriately credentialed professionals when a project requires them.</p>
         </div>
         <div>
           <h3>Contact</h3>

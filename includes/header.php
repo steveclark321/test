@@ -20,6 +20,7 @@ $breadcrumb_map = [
     'about' => [['name' => 'Home', 'path' => '/'], ['name' => 'About Us', 'path' => '/about']],
     'services' => [['name' => 'Home', 'path' => '/'], ['name' => 'Services', 'path' => '/services']],
     'approach' => [['name' => 'Home', 'path' => '/'], ['name' => 'Our Approach', 'path' => '/our-approach']],
+    'gallery' => [['name' => 'Home', 'path' => '/'], ['name' => 'Gallery', 'path' => '/gallery']],
     'enquiries' => [['name' => 'Home', 'path' => '/'], ['name' => 'Project Enquiries', 'path' => '/project-enquiries']],
     'contact' => [['name' => 'Home', 'path' => '/'], ['name' => 'Contact', 'path' => '/contact']],
     'privacy' => [['name' => 'Home', 'path' => '/'], ['name' => 'Privacy Policy', 'path' => '/privacy-policy']],
@@ -37,7 +38,7 @@ $org_schema = [
     'telephone' => '+1' . $site['phone_raw'],
     'image' => rtrim($site['base_url'], '/') . '/assets/images/hero.jpg',
     'logo' => rtrim($site['base_url'], '/') . '/assets/logo/logo.svg',
-    'description' => 'Professional building and construction consulting based in Lake Worth, Florida.',
+    'description' => 'Construction, consulting, and HVAC project support based in Lake Worth, Florida.',
     'address' => [
         '@type' => 'PostalAddress',
         'streetAddress' => $site['address_line1'],
@@ -69,6 +70,7 @@ $webpage_types = [
     'privacy' => 'WebPage',
     'terms' => 'WebPage',
     'services' => 'CollectionPage',
+    'gallery' => 'CollectionPage',
     'approach' => 'WebPage',
     'enquiries' => 'WebPage',
 ];

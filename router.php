@@ -6,6 +6,7 @@ $routes = [
     '/' => 'index.php',
     '/about' => 'about.php',
     '/services' => 'services.php',
+    '/gallery' => 'gallery.php',
     '/our-approach' => 'approach.php',
     '/project-enquiries' => 'enquiries.php',
     '/contact' => 'contact.php',
@@ -14,8 +15,18 @@ $routes = [
     '/api/enquiry' => 'php-api/enquiry.php',
     '/api/contact' => 'php-api/contact.php',
 ];
-if (preg_match('#^/(index|about|services|approach|enquiries|contact|privacy|terms)\.php$#', $path, $m)) {
-    $map = ['index'=>'/','about'=>'/about','services'=>'/services','approach'=>'/our-approach','enquiries'=>'/project-enquiries','contact'=>'/contact','privacy'=>'/privacy-policy','terms'=>'/terms'];
+if (preg_match('#^/(index|about|services|gallery|approach|enquiries|contact|privacy|terms)\.php$#', $path, $m)) {
+    $map = [
+        'index' => '/',
+        'about' => '/about',
+        'services' => '/services',
+        'gallery' => '/gallery',
+        'approach' => '/our-approach',
+        'enquiries' => '/project-enquiries',
+        'contact' => '/contact',
+        'privacy' => '/privacy-policy',
+        'terms' => '/terms',
+    ];
     $target = $map[$m[1]] ?? '/';
     $qs = $_SERVER['QUERY_STRING'] ?? '';
     header('Location: ' . $target . ($qs !== '' ? '?' . $qs : ''), true, 301);

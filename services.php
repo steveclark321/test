@@ -1,7 +1,7 @@
 <?php
-$page_title = 'Construction Consulting Services | Lake Worth FL';
-$page_description = 'Explore building and construction consulting services in Lake Worth, FL: project planning, construction project advisory, development guidance, and project review.';
-$page_keywords = 'construction consulting services, building project consulting, construction project advisory, construction consulting Florida, Lake Worth FL';
+$page_title = 'Construction, Consulting & HVAC Services | Lake Worth FL';
+$page_description = 'Construction support, professional consulting, and HVAC project guidance from Keane Builder Consulting in Lake Worth, Florida.';
+$page_keywords = 'construction services Lake Worth FL, HVAC consulting Florida, building consulting, construction consulting Florida';
 $current_page = 'services';
 $canonical_path = '/services';
 $og_image_path = '/assets/images/structural.jpg';
@@ -10,8 +10,8 @@ require_once __DIR__ . '/includes/site-config.php';
 $page_schema = [
     '@context' => 'https://schema.org',
     '@type' => 'ItemList',
-    'name' => 'Construction Consulting Services',
-    'description' => 'Building and construction consulting services from KEANE BUILDER CONSULTING LLC in Lake Worth, Florida.',
+    'name' => 'Construction, Consulting & HVAC Services',
+    'description' => 'Construction, consulting, and HVAC services from KEANE BUILDER CONSULTING LLC in Lake Worth, Florida.',
     'numberOfItems' => count($services),
     'itemListElement' => [],
 ];
@@ -32,14 +32,14 @@ require __DIR__ . '/includes/header.php';
   <div class="hero-overlay" aria-hidden="true"></div>
   <div class="page-hero-content">
     <p class="eyebrow" style="color:var(--copper-light);">Services</p>
-    <h1>Building &amp; Construction Consulting</h1>
-    <p>Support for building projects and construction consulting — including planning, advisory, review, and development-related discussions.</p>
+    <h1>Construction, Consulting &amp; HVAC</h1>
+    <p>Full-spectrum support for construction projects, consulting engagements, and HVAC-related planning discussions.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <p class="lead reveal" style="max-width:44rem;margin-bottom:2rem;">KEANE BUILDER CONSULTING LLC supports clients across the following consulting areas. Share your project details and we will help determine where to begin.</p>
+    <p class="lead reveal" style="max-width:44rem;margin-bottom:2rem;">KEANE BUILDER CONSULTING LLC supports clients across construction, consulting, and HVAC. Share your project details and we will help determine where to begin.</p>
     <?php foreach ($services as $service): ?>
       <article class="service-block reveal" id="<?= htmlspecialchars($service['id'], ENT_QUOTES, 'UTF-8') ?>">
         <div class="service-block-media">
