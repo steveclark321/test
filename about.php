@@ -1,11 +1,11 @@
 <?php
 $page_title = 'About Us | Building Consulting Florida | KEANE BUILDER';
-$page_description = 'Learn about KEANE BUILDER CONSULTING LLC, a Lake Worth, Florida firm focused on building consulting, clear communication, and thoughtful construction project guidance.';
-$page_keywords = 'building consulting Florida, construction consulting Lake Worth FL, KEANE BUILDER CONSULTING LLC, Lake Worth construction consulting';
+$page_description = 'Meet Scott Keane, owner of KEANE BUILDER CONSULTING LLC — a Lake Worth, Florida firm focused on construction, consulting, and HVAC project support.';
+$page_keywords = 'Scott Keane, Keane Builder Consulting owner, building consulting Florida, construction consulting Lake Worth FL';
 $current_page = 'about';
 $canonical_path = '/about';
-$og_image_path = '/assets/images/modern-building.jpg';
-$og_image_alt = 'About KEANE BUILDER CONSULTING LLC in Lake Worth, Florida';
+$og_image_path = '/assets/images/scott-keane.jpg';
+$og_image_alt = 'Scott Keane, owner of KEANE BUILDER CONSULTING LLC';
 require __DIR__ . '/includes/header.php';
 ?>
 
@@ -21,6 +21,23 @@ require __DIR__ . '/includes/header.php';
 
 <section class="section">
   <div class="container">
+    <div class="owner-block reveal">
+      <div class="owner-photo">
+        <img src="/assets/images/scott-keane.jpg" alt="Scott Keane, owner of Keane Builder Consulting" width="1024" height="682" fetchpriority="high">
+      </div>
+      <div class="owner-copy">
+        <p class="eyebrow">Owner</p>
+        <h2>Scott Keane</h2>
+        <p class="owner-role">Owner, Keane Builder Consulting</p>
+        <p>Scott Keane leads KEANE BUILDER CONSULTING LLC from Lake Worth, Florida. He works directly with clients on construction support, consulting conversations, and HVAC-related project planning.</p>
+        <p>His focus is practical guidance — helping property owners and businesses organize project discussions, clarify priorities, and move building work forward with confidence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-muted">
+  <div class="container">
     <div class="grid-2">
       <div class="copy reveal">
         <p class="eyebrow">Our Company</p>
@@ -29,14 +46,14 @@ require __DIR__ . '/includes/header.php';
         <p>We give clients a reliable place to start — whether the focus is a building opportunity, construction planning, or a broader consulting conversation around priorities and next steps.</p>
         <p>If you are evaluating a new build, reviewing project materials, or deciding what questions to ask next, our role is to bring structure and perspective to that conversation.</p>
       </div>
-      <div class="media-frame reveal">
-        <img src="/assets/images/consulting.jpg" alt="Professional office environment for consulting work" width="1600" height="1067" loading="lazy">
+      <div class="media-frame reveal media-frame-logo">
+        <img src="/assets/logo/keane-logo-full.jpg" alt="Keane Builder Consulting logo" width="1024" height="1024" loading="lazy">
       </div>
     </div>
   </div>
 </section>
 
-<section class="section section-muted">
+<section class="section">
   <div class="container">
     <div class="section-head reveal">
       <p class="eyebrow">Philosophy</p>
@@ -52,7 +69,7 @@ require __DIR__ . '/includes/header.php';
   </div>
 </section>
 
-<section class="section">
+<section class="section section-muted">
   <div class="container">
     <div class="grid-2 reverse">
       <div class="media-frame reveal">
@@ -77,7 +94,7 @@ require __DIR__ . '/includes/header.php';
 <section class="cta-band">
   <div class="container reveal">
     <h2>Ready to Begin a Discussion?</h2>
-    <p>Tell us about your project. We will follow up and take it from there.</p>
+    <p>Tell us about your project. Scott and the team will follow up and take it from there.</p>
     <a class="btn btn-copper" href="/project-enquiries">Discuss Your Project</a>
   </div>
 </section>

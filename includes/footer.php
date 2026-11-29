@@ -4,7 +4,7 @@
     <div class="footer-top">
       <div class="container footer-grid">
         <div class="footer-brand">
-          <img src="/assets/logo/logo-white.svg" alt="Keane Builder Consulting" width="250" height="44">
+          <img src="/assets/logo/logo-white.png" alt="Keane Builder Consulting" width="120" height="120" class="footer-logo">
           <p>Construction, consulting, and HVAC support based in Lake Worth, Florida. We help clients move building projects forward with clarity and practical guidance.</p>
           <p class="footer-note">KEANE BUILDER CONSULTING LLC provides construction, consulting, and HVAC-related project support. Licensed contracting, engineering, architecture, inspection, or specialized HVAC installation/service work is handled by appropriately credentialed professionals when a project requires them.</p>
         </div>
@@ -12,6 +12,7 @@
           <h3>Contact</h3>
           <ul class="footer-contact">
             <li>KEANE BUILDER CONSULTING LLC</li>
+            <li>Scott Keane, Owner</li>
             <li><?= htmlspecialchars($site['city_state_long'], ENT_QUOTES, 'UTF-8') ?></li>
             <li><a href="<?= htmlspecialchars($site['phone_href'], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($site['phone'], ENT_QUOTES, 'UTF-8') ?></a></li>
             <li><a href="<?= htmlspecialchars($site['email_href'], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($site['email'], ENT_QUOTES, 'UTF-8') ?></a></li>
