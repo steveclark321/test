@@ -12,7 +12,7 @@ require __DIR__ . '/includes/header.php';
   <div class="page-hero-content">
     <p class="eyebrow" style="color:var(--copper-light);">Process</p>
     <h1>Our Approach</h1>
-    <p>A clear, four-stage process designed to keep project conversations organized and productive.</p>
+    <p>A straightforward process that keeps project conversations organized from the first discussion through next steps.</p>
   </div>
 </section>
 
@@ -21,7 +21,7 @@ require __DIR__ . '/includes/header.php';
     <div class="section-head reveal">
       <p class="eyebrow">How We Work</p>
       <h2>From First Conversation to Moving Forward</h2>
-      <p class="lead">Prospective clients can begin with a short enquiry. The more clearly you can describe your project goals and current questions, the more useful the discussion can be.</p>
+      <p class="lead">Most engagements begin with a short enquiry. Share your project goals and current questions — that context helps us prepare a more useful discussion.</p>
     </div>
 
     <div class="process-item reveal"><div class="process-num">01</div><div>

@@ -12,7 +12,7 @@ require __DIR__ . '/includes/header.php';
   <div class="page-hero-content">
     <p class="eyebrow" style="color:var(--copper-light);">Contact</p>
     <h1>Let's Start a Conversation.</h1>
-    <p>Reach KEANE BUILDER CONSULTING LLC by email or through the form below.</p>
+    <p>Email us directly or send a message below. We respond to enquiries from our Lake Worth, Florida office.</p>
   </div>
 </section>
 
@@ -21,6 +21,7 @@ require __DIR__ . '/includes/header.php';
     <div class="contact-layout">
       <aside class="contact-card reveal">
         <h2>KEANE BUILDER CONSULTING LLC</h2>
+        <p style="margin-top:-.35rem;color:rgba(255,255,255,.7);font-size:.92rem;">Florida Limited Liability Company</p>
         <ul class="contact-list">
           <li>
             <strong>Address</strong>
@@ -34,7 +35,7 @@ require __DIR__ . '/includes/header.php';
           </li>
         </ul>
         <div class="map-embed" style="margin-top:1rem;">
-          <iframe title="Map of 3080 Buccaneer Road, Lake Worth, FL 33462" src="<?= htmlspecialchars($site['map_embed'], ENT_QUOTES, 'UTF-8') ?>" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <iframe title="Map of 3080 Buccaneer Road, Lake Worth, FL 33462" src="<?= htmlspecialchars($site['map_embed'], ENT_QUOTES, 'UTF-8') ?>" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
         <p style="margin-top:1.5rem;"><a class="btn btn-copper btn-sm" href="/project-enquiries">Discuss Your Project</a></p>
       </aside>

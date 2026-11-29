@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="KEANE BUILDER CONSULTING LLC">
   <rect width="64" height="64" fill="#142435"/>
-  <rect x="8" y="8" width="48" height="48" fill="none" stroke="#B47A4C" stroke-width="1.5"/>
-  <path d="M18 46 V18 H24 V30 L38 18 H44 L30 30 L44 46 H38 L24 34 V46 Z" fill="#FFFFFF"/>
-  <path d="M16 50 H48" stroke="#B47A4C" stroke-width="2.5" stroke-linecap="square"/>
+  <rect x="7" y="7" width="50" height="50" fill="none" stroke="#B47A4C" stroke-width="2"/>
+  <path d="M18 48 V16 H25 V30 L40 16 H48 L31.5 31.5 L48 48 H40 L25 36.5 V48 Z" fill="#FFFFFF"/>
+  <rect x="18" y="50" width="28" height="3" fill="#B47A4C"/>
 </svg>

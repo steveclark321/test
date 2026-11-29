@@ -1,18 +1,18 @@
 <?php
 $page_title = 'About Us | KEANE BUILDER CONSULTING LLC';
-$page_description = 'Learn about KEANE BUILDER CONSULTING LLC — a Lake Worth, Florida building and construction consulting business focused on thoughtful planning and clear communication.';
+$page_description = 'About KEANE BUILDER CONSULTING LLC — building and construction consulting based in Lake Worth, Florida.';
 $current_page = 'about';
 $canonical_path = '/about';
 require __DIR__ . '/includes/header.php';
 ?>
 
 <section class="page-hero">
-  <div class="hero-media"><img src="/assets/images/modern-building.jpg" alt="Modern building exterior representing construction consulting" width="1200" height="800" fetchpriority="high"></div>
+  <div class="hero-media"><img src="/assets/images/modern-building.jpg" alt="Modern commercial building exterior" width="1600" height="1067" fetchpriority="high"></div>
   <div class="hero-overlay" aria-hidden="true"></div>
   <div class="page-hero-content">
     <p class="eyebrow" style="color:var(--copper-light);">About</p>
     <h1>About KEANE BUILDER CONSULTING LLC</h1>
-    <p>A Florida-based building and construction consulting business focused on thoughtful planning and professional project discussions.</p>
+    <p>A Florida consulting business dedicated to clear, practical conversations around building and construction projects.</p>
   </div>
 </section>
 
@@ -20,14 +20,14 @@ require __DIR__ . '/includes/header.php';
   <div class="container">
     <div class="grid-2">
       <div class="copy reveal">
-        <p class="eyebrow">Company Introduction</p>
-        <h2>A Professional Point of Contact for Construction Conversations</h2>
-        <p>KEANE BUILDER CONSULTING LLC is based in Lake Worth, Florida, and provides a professional setting for individuals and businesses seeking guidance related to building and construction projects.</p>
-        <p>We focus on helping clients organize their questions, clarify project considerations, and approach development discussions with greater structure and confidence.</p>
-        <p>Our work is rooted in clear communication and careful attention to the information that shapes construction-related decisions.</p>
+        <p class="eyebrow">Our Company</p>
+        <h2>Built Around Clear Thinking and Careful Conversation</h2>
+        <p>KEANE BUILDER CONSULTING LLC operates from Lake Worth, Florida, serving clients who need professional guidance related to building, construction planning, and property development discussions.</p>
+        <p>We exist to give clients a reliable place to start — a consulting relationship focused on organizing information, clarifying priorities, and helping projects move forward with greater confidence.</p>
+        <p>Whether you are evaluating a new build, reviewing project materials, or simply trying to understand what questions to ask next, our role is to bring structure and perspective to the conversation.</p>
       </div>
       <div class="media-frame reveal">
-        <img src="/assets/images/consulting.jpg" alt="Professional consulting discussion for a construction project" width="1200" height="800" loading="lazy">
+        <img src="/assets/images/consulting.jpg" alt="Professional office environment for consulting work" width="1600" height="1067" loading="lazy">
       </div>
     </div>
   </div>
@@ -37,13 +37,14 @@ require __DIR__ . '/includes/header.php';
   <div class="container">
     <div class="section-head reveal">
       <p class="eyebrow">Philosophy</p>
-      <h2>Business Philosophy</h2>
-      <p class="lead">Construction projects benefit from careful listening, organized thinking, and honest conversation. KEANE BUILDER CONSULTING LLC approaches each enquiry with that standard in mind.</p>
+      <h2>How We Think About the Work</h2>
+      <p class="lead">Construction decisions benefit from careful listening, organized thinking, and honest discussion. That is the standard we bring to every enquiry.</p>
     </div>
-    <div class="grid-3">
-      <article class="principle reveal"><h3>Clarity First</h3><p>We prioritize understandable language so clients can follow the discussion and make informed choices.</p></article>
-      <article class="principle reveal"><h3>Thoughtful Planning</h3><p>We help organize project information before recommendations or next steps are considered.</p></article>
-      <article class="principle reveal"><h3>Respectful Engagement</h3><p>Every conversation is treated as a professional business discussion with care and attention.</p></article>
+    <div class="principle-row reveal">
+      <article class="principle"><div class="principle-icon">01</div><h3>Clarity First</h3><p>We use plain language so clients can follow the discussion and make informed choices.</p></article>
+      <article class="principle"><div class="principle-icon">02</div><h3>Thoughtful Planning</h3><p>We organize project information before jumping ahead to recommendations.</p></article>
+      <article class="principle"><div class="principle-icon">03</div><h3>Respectful Engagement</h3><p>Every conversation is treated as a serious business discussion.</p></article>
+      <article class="principle"><div class="principle-icon">04</div><h3>Practical Outcomes</h3><p>We focus on next steps clients can actually use.</p></article>
     </div>
   </div>
 </section>
@@ -52,19 +53,19 @@ require __DIR__ . '/includes/header.php';
   <div class="container">
     <div class="grid-2 reverse">
       <div class="media-frame reveal">
-        <img src="/assets/images/construction-site.jpg" alt="Construction site representing project development considerations" width="1200" height="800" loading="lazy">
+        <img src="/assets/images/construction-site.jpg" alt="Active construction site in progress" width="1600" height="1067" loading="lazy">
       </div>
       <div class="copy reveal">
-        <p class="eyebrow">Values</p>
+        <p class="eyebrow">What Matters to Us</p>
         <h2>Professional Values</h2>
         <ul class="check-list">
           <li>Clear, respectful communication</li>
-          <li>Attention to project detail</li>
-          <li>Practical, grounded perspective</li>
+          <li>Careful attention to project detail</li>
+          <li>A practical, grounded perspective</li>
           <li>Organized consulting conversations</li>
-          <li>Commitment to thoughtful next steps</li>
+          <li>Thoughtful guidance on next steps</li>
         </ul>
-        <p style="margin-top:1.5rem;">KEANE BUILDER CONSULTING LLC is not presented here as a licensed engineering firm, general contractor, architect, inspector, or construction manager. Our focus is consulting and advisory conversation related to building and construction considerations.</p>
+        <p style="margin-top:1.5rem;">We work as a consulting practice. When a project requires licensed design, engineering, contracting, inspection, or construction management services, we help clients understand when those specialists should be involved.</p>
       </div>
     </div>
   </div>
@@ -73,7 +74,7 @@ require __DIR__ . '/includes/header.php';
 <section class="cta-band">
   <div class="container reveal">
     <h2>Ready to Begin a Discussion?</h2>
-    <p>Share a few details about your project and our team will follow up.</p>
+    <p>Tell us about your project. We will follow up and take it from there.</p>
     <a class="btn btn-copper" href="/project-enquiries">Discuss Your Project</a>
   </div>
 </section>
