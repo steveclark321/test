@@ -13,6 +13,7 @@
           <ul class="footer-contact">
             <li>KEANE BUILDER CONSULTING LLC</li>
             <li><?= htmlspecialchars($site['city_state_long'], ENT_QUOTES, 'UTF-8') ?></li>
+            <li><a href="<?= htmlspecialchars($site['phone_href'], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($site['phone'], ENT_QUOTES, 'UTF-8') ?></a></li>
             <li><a href="<?= htmlspecialchars($site['email_href'], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($site['email'], ENT_QUOTES, 'UTF-8') ?></a></li>
             <li><a href="/contact">Full contact details</a></li>
           </ul>

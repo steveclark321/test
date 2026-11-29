@@ -34,6 +34,7 @@ $org_schema = [
     'name' => 'KEANE BUILDER CONSULTING LLC',
     'url' => $site['base_url'],
     'email' => $site['email'],
+    'telephone' => '+1' . $site['phone_raw'],
     'image' => rtrim($site['base_url'], '/') . '/assets/images/hero.jpg',
     'logo' => rtrim($site['base_url'], '/') . '/assets/logo/logo.svg',
     'description' => 'Professional building and construction consulting based in Lake Worth, Florida.',

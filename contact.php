@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Contact | Construction Consulting Lake Worth FL';
-$page_description = 'Contact KEANE BUILDER CONSULTING LLC in Lake Worth, Florida for building and construction consulting. Email info@keanebuilderconsulting.com.';
+$page_description = 'Contact KEANE BUILDER CONSULTING LLC in Lake Worth, Florida for building and construction consulting. Call (728) 231-1659 or email info@keanebuilderconsulting.com.';
 $page_keywords = 'contact construction consulting Lake Worth FL, building consulting Florida, KEANE BUILDER CONSULTING LLC contact';
 $current_page = 'contact';
 $canonical_path = '/contact';
@@ -15,7 +15,7 @@ require __DIR__ . '/includes/header.php';
   <div class="page-hero-content">
     <p class="eyebrow" style="color:var(--copper-light);">Contact</p>
     <h1>Let's Start a Conversation.</h1>
-    <p>Email us directly or send a message below. We respond to enquiries from our Lake Worth, Florida office.</p>
+    <p>Call or email us, or send a message below. We respond to enquiries from our Lake Worth, Florida office.</p>
   </div>
 </section>
 
@@ -31,6 +31,10 @@ require __DIR__ . '/includes/header.php';
             3080 Buccaneer Road<br>
             Lake Worth, FL 33462<br>
             United States
+          </li>
+          <li>
+            <strong>Phone</strong>
+            <a href="<?= htmlspecialchars($site['phone_href'], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($site['phone'], ENT_QUOTES, 'UTF-8') ?></a>
           </li>
           <li>
             <strong>Email</strong>

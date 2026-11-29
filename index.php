@@ -31,6 +31,7 @@ require_once __DIR__ . '/includes/site-config.php';
 <div class="identity-bar">
   <div class="container identity-bar-inner">
     <span><strong>KEANE BUILDER CONSULTING LLC</strong> · Lake Worth, Florida</span>
+    <a href="<?= htmlspecialchars($site['phone_href'], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($site['phone'], ENT_QUOTES, 'UTF-8') ?></a>
     <a href="mailto:info@keanebuilderconsulting.com">info@keanebuilderconsulting.com</a>
   </div>
 </div>

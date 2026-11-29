@@ -94,7 +94,7 @@ require __DIR__ . '/includes/header.php';
 
 <section class="section-sm">
   <div class="container" style="text-align:center;">
-    <p>Prefer email? Reach us at <a href="mailto:info@keanebuilderconsulting.com">info@keanebuilderconsulting.com</a>.</p>
+    <p>Prefer to call or email? Reach us at <a href="tel:+17282311659">(728) 231-1659</a> or <a href="mailto:info@keanebuilderconsulting.com">info@keanebuilderconsulting.com</a>.</p>
   </div>
 </section>
 

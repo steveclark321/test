@@ -34,7 +34,7 @@ require __DIR__ . '/includes/header.php';
     <h2>5. Your Choices</h2>
     <p>You may request access to, correction of, or deletion of personal information you have provided, subject to legal and operational requirements, by emailing <a href="mailto:info@keanebuilderconsulting.com">info@keanebuilderconsulting.com</a>.</p>
     <h2>6. Contact</h2>
-    <p>KEANE BUILDER CONSULTING LLC<br>3080 Buccaneer Road<br>Lake Worth, FL 33462<br>Email: <a href="mailto:info@keanebuilderconsulting.com">info@keanebuilderconsulting.com</a></p>
+    <p>KEANE BUILDER CONSULTING LLC<br>3080 Buccaneer Road<br>Lake Worth, FL 33462<br>Phone: <a href="tel:+17282311659">(728) 231-1659</a><br>Email: <a href="mailto:info@keanebuilderconsulting.com">info@keanebuilderconsulting.com</a></p>
   </div>
 </section>
 
