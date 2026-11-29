@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Contact Us | KEANE BUILDER CONSULTING LLC';
-$page_description = 'Contact KEANE BUILDER CONSULTING LLC at 3080 Buccaneer Road, Lake Worth, FL 33462 or email info@keanebuilderconsulting.com.';
+$page_description = 'Contact KEANE BUILDER CONSULTING LLC in Lake Worth, Florida — email info@keanebuilderconsulting.com.';
 $current_page = 'contact';
 $canonical_path = '/contact';
 require __DIR__ . '/includes/header.php';

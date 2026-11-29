@@ -9,6 +9,8 @@ $site = [
     'address_line2' => 'Lake Worth, FL 33462',
     'address_country' => 'United States',
     'address' => '3080 Buccaneer Road, Lake Worth, FL 33462',
+    'city_state' => 'Lake Worth, FL',
+    'city_state_long' => 'Lake Worth, Florida',
     'base_url' => 'https://keanebuilderconsulting.com',
     'map_embed' => 'https://maps.google.com/maps?q=3080+Buccaneer+Road,+Lake+Worth,+FL+33462&z=15&output=embed',
     'map_link' => 'https://www.google.com/maps/search/?api=1&query=3080+Buccaneer+Road,+Lake+Worth,+FL+33462',

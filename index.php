@@ -27,8 +27,7 @@ require_once __DIR__ . '/includes/site-config.php';
 
 <div class="identity-bar">
   <div class="container identity-bar-inner">
-    <span><strong>KEANE BUILDER CONSULTING LLC</strong> · Florida Limited Liability Company</span>
-    <span>3080 Buccaneer Road, Lake Worth, FL 33462</span>
+    <span><strong>KEANE BUILDER CONSULTING LLC</strong> · Lake Worth, Florida</span>
     <a href="mailto:info@keanebuilderconsulting.com">info@keanebuilderconsulting.com</a>
   </div>
 </div>
@@ -87,43 +86,7 @@ require_once __DIR__ . '/includes/site-config.php';
       <article class="principle"><div class="principle-icon">03</div><h3>Practical Perspective</h3><p>Grounded advice focused on usable insight — not complexity for its own sake.</p></article>
       <article class="principle"><div class="principle-icon">04</div><h3>Professional Approach</h3><p>Organized, respectful engagement suited to property owners, developers, and business clients.</p></article>
     </div>
-  </div>
-</section>
-
-<section class="section section-navy">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow" style="color:var(--copper-light);">Our Approach</p>
-      <h2>A Clear Path From First Conversation to Next Steps</h2>
-    </div>
-    <div class="process-list">
-      <div class="process-item reveal"><div class="process-num">01</div><div><h3>Initial Discussion</h3><p>We learn about your project, goals, and requirements so the conversation starts on solid ground.</p></div></div>
-      <div class="process-item reveal"><div class="process-num">02</div><div><h3>Project Understanding</h3><p>We review the information you provide and identify the considerations that matter most.</p></div></div>
-      <div class="process-item reveal"><div class="process-num">03</div><div><h3>Consultation</h3><p>We discuss options, priorities, and practical next steps in clear, usable terms.</p></div></div>
-      <div class="process-item reveal"><div class="process-num">04</div><div><h3>Moving Forward</h3><p>We help you understand what comes next so you can continue with greater confidence.</p></div></div>
-    </div>
-    <p class="reveal" style="margin-top:2rem;"><a class="btn btn-copper" href="/project-enquiries">Start a Conversation</a></p>
-  </div>
-</section>
-
-<section class="section section-muted">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow">Location</p>
-      <h2>Proudly Based in Lake Worth, Florida.</h2>
-    </div>
-    <div class="location-card reveal">
-      <div class="location-copy">
-        <h3>KEANE BUILDER CONSULTING LLC</h3>
-        <p>3080 Buccaneer Road<br>Lake Worth, FL 33462<br>United States</p>
-        <p><a href="mailto:info@keanebuilderconsulting.com">info@keanebuilderconsulting.com</a></p>
-        <p style="margin-top:.75rem;"><a href="<?= htmlspecialchars($site['map_link'], ENT_QUOTES, 'UTF-8') ?>" target="_blank" rel="noopener">View on Google Maps</a></p>
-        <p style="margin-top:1.5rem;"><a class="btn btn-copper" href="/contact">Contact Our Team</a></p>
-      </div>
-      <div class="map-embed">
-        <iframe title="KEANE BUILDER CONSULTING LLC location map" src="<?= htmlspecialchars($site['map_embed'], ENT_QUOTES, 'UTF-8') ?>" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-      </div>
-    </div>
+    <p class="reveal" style="text-align:center;margin-top:2.5rem;"><a class="btn btn-outline-dark" href="/our-approach">See How We Work</a></p>
   </div>
 </section>
 
