@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /api/
+Disallow: /includes/
+Disallow: /submissions/
+Disallow: /php-api/
+
+Sitemap: https://keanebuilderconsulting.com/sitemap.xml

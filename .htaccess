@@ -1,0 +1,20 @@
+Options -Indexes
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  DirectoryIndex index.php index.html
+  RewriteRule ^submissions/ - [F,L]
+  RewriteRule ^includes/ - [F,L]
+  RewriteCond %{THE_REQUEST} \s/index\.php[\s?] [NC]
+  RewriteRule ^index\.php$ / [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+((?:about|services|contact|privacy|terms))\.php[\s?] [NC]
+  RewriteRule ^ %1 [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+approach\.php[\s?] [NC]
+  RewriteRule ^ our-approach [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+enquiries\.php[\s?] [NC]
+  RewriteRule ^ project-enquiries [R=301,L]
+  RewriteRule ^(about|services|contact|terms)/?$ $1.php [L,QSA]
+  RewriteRule ^our-approach/?$ approach.php [L,QSA]
+  RewriteRule ^project-enquiries/?$ enquiries.php [L,QSA]
+  RewriteRule ^privacy-policy/?$ privacy.php [L,QSA]
+  RewriteRule ^api/(enquiry|contact)/?$ php-api/$1.php [L,QSA]
+</IfModule>

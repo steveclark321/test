@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 72" role="img" aria-label="KEANE BUILDER CONSULTING LLC">
+  <defs>
+    <linearGradient id="copper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C89263"/>
+      <stop offset="100%" stop-color="#B47A4C"/>
+    </linearGradient>
+  </defs>
+  <!-- Architectural K mark -->
+  <rect x="1" y="8" width="56" height="56" rx="4" fill="none" stroke="#142435" stroke-width="2"/>
+  <path d="M18 20 V52" stroke="#142435" stroke-width="3.5" stroke-linecap="square"/>
+  <path d="M18 36 L40 20" stroke="url(#copper)" stroke-width="3.5" stroke-linecap="square"/>
+  <path d="M18 36 L40 52" stroke="#142435" stroke-width="3.5" stroke-linecap="square"/>
+  <path d="M12 58 H46" stroke="url(#copper)" stroke-width="2.5" stroke-linecap="square"/>
+  <!-- Wordmark -->
+  <text x="72" y="34" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="2.2" fill="#142435">KEANE BUILDER</text>
+  <text x="72" y="54" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" letter-spacing="3.8" fill="#B47A4C">CONSULTING LLC</text>
+</svg>
