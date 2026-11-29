@@ -6,4 +6,4 @@ Disallow: /includes/
 Disallow: /submissions/
 Disallow: /php-api/
 
-Sitemap: https://keanebuilderconsulting.com/sitemap.xml
+Sitemap: https://keanebuilder.com/sitemap.xml

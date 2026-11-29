@@ -36,7 +36,7 @@ $header_transparent = !empty($header_transparent);
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "KEANE BUILDER CONSULTING LLC",
-    "url": "https://keanebuilderconsulting.com",
+    "url": "<?= htmlspecialchars($site['base_url'], ENT_QUOTES, 'UTF-8') ?>",
     "email": "info@keanebuilderconsulting.com",
     "address": {
       "@type": "PostalAddress",
