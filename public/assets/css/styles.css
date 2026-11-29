@@ -70,16 +70,20 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .site-header {
   position: sticky; top: 0; z-index: 1000;
-  background: rgba(20,36,53,.96); backdrop-filter: blur(10px);
+  background: rgba(20,36,53,.96);
   border-bottom: 1px solid rgba(255,255,255,.06);
   transition: background .25s var(--ease), box-shadow .25s;
 }
 .site-header.is-transparent {
   background: transparent; border-bottom-color: transparent; position: absolute; left: 0; right: 0;
 }
-.site-header.is-transparent.is-scrolled {
-  position: fixed; background: rgba(20,36,53,.96); border-bottom-color: rgba(255,255,255,.06);
+.site-header.is-transparent.is-scrolled,
+.site-header.is-scrolled {
+  background: rgba(20,36,53,.96); border-bottom-color: rgba(255,255,255,.06);
   box-shadow: 0 8px 24px rgba(14,26,38,.2);
+}
+.site-header.is-transparent.is-scrolled {
+  position: fixed; left: 0; right: 0;
 }
 .header-inner {
   width: min(100% - 2rem, var(--max)); margin-inline: auto;

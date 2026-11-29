@@ -5,6 +5,22 @@
   const nav = document.querySelector(".primary-nav");
   const toast = document.getElementById("toast");
 
+  // Reparent mobile drawer to body so position:fixed is viewport-relative
+  // (avoids containing-block issues from absolute/sticky headers).
+  const mq = window.matchMedia("(max-width: 980px)");
+  const placeNav = () => {
+    if (!nav || !header) return;
+    if (mq.matches) {
+      if (nav.parentElement !== document.body) document.body.appendChild(nav);
+    } else {
+      const inner = header.querySelector(".header-inner");
+      if (inner && nav.parentElement !== inner) inner.appendChild(nav);
+    }
+  };
+  placeNav();
+  if (mq.addEventListener) mq.addEventListener("change", placeNav);
+  else if (mq.addListener) mq.addListener(placeNav);
+
   if (toggle && nav) {
     toggle.addEventListener("click", () => {
       const open = !nav.classList.contains("is-open");
