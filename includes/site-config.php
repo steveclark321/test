@@ -232,8 +232,6 @@ $selected_work = [
         'image' => '/assets/images/work-tlc-gbp-1.jpg',
         'alt' => 'Google Business photo from TLC Engineering Solutions — construction project in Orlando',
         'website' => 'https://tlc-engineers.com/',
-        'map_embed' => 'https://maps.google.com/maps?q=TLC+Engineering+Solutions,+255+S+Orange+Ave,+Orlando,+FL+32801&z=17&output=embed',
-        'map_label' => 'TLC Engineering Solutions — Orlando HQ',
         'address' => '255 S Orange Ave, Suite 1600, Orlando, FL 32801',
         'gallery_images' => [
             ['src' => '/assets/images/work-tlc-gbp-1.jpg', 'alt' => 'TLC Engineering Solutions Google Business construction project photo'],
@@ -249,8 +247,6 @@ $selected_work = [
         'image' => '/assets/images/work-industrious-gbp-1.jpg',
         'alt' => 'Google Business exterior photo of Industrious at 300 S Orange Avenue Orlando',
         'website' => 'https://www.industriousoffice.com/locations/300-s-orange-avenue-suite-1000',
-        'map_embed' => 'https://maps.google.com/maps?q=Industrious,+300+S+Orange+Avenue,+Orlando,+FL+32801&z=17&output=embed',
-        'map_label' => 'Industrious — Downtown Orlando',
         'address' => '300 S Orange Avenue, Suite 1000, Orlando, FL 32801',
         'gallery_images' => [
             ['src' => '/assets/images/work-industrious-gbp-1.jpg', 'alt' => 'Industrious Orlando Google Business building exterior'],
@@ -265,8 +261,6 @@ $selected_work = [
         'image' => '/assets/images/work-spectrum-gbp-1.jpg',
         'alt' => 'Google Business photo from Spectrum Solar Power — residential solar installation',
         'website' => 'https://www.spectrumsolarpower.com/',
-        'map_embed' => 'https://maps.google.com/maps?q=Spectrum+Solar+Power,+121+S+Orange+Ave,+Orlando,+FL+32801&z=17&output=embed',
-        'map_label' => 'Spectrum Solar Power — Orlando',
         'address' => '121 South Orange Avenue, Suite 1500, Orlando, FL 32801',
         'gallery_images' => [
             ['src' => '/assets/images/work-spectrum-gbp-1.jpg', 'alt' => 'Spectrum Solar Power Google Business solar roof installation'],
@@ -281,8 +275,6 @@ $selected_work = [
         'image' => '/assets/images/work-acrisure-gbp-1.jpg',
         'alt' => 'Google Business photo associated with Acrisure Mortgage Orlando commercial building',
         'website' => 'https://acrisuremortgage.com/',
-        'map_embed' => 'https://maps.google.com/maps?q=Acrisure+Mortgage,+189+S+Orange+Ave,+Orlando,+FL+32801&z=17&output=embed',
-        'map_label' => 'Acrisure Mortgage, LLC — Orlando HQ',
         'address' => '189 S Orange Ave, Suite 970, Orlando, FL 32801',
         'gallery_images' => [
             ['src' => '/assets/images/work-acrisure-gbp-1.jpg', 'alt' => 'Acrisure Mortgage Google Business commercial building photo'],
@@ -297,8 +289,6 @@ $selected_work = [
         'image' => '/assets/images/work-industrious-wpb-gbp-1.jpg',
         'alt' => 'Google Business exterior photo of Industrious West Palm Beach',
         'website' => 'https://www.industriousoffice.com/',
-        'map_embed' => 'https://maps.google.com/maps?q=Industrious,+222+Lakeview+Ave,+West+Palm+Beach,+FL+33401&z=17&output=embed',
-        'map_label' => 'Industrious — West Palm Beach',
         'address' => '222 Lakeview Ave, West Palm Beach, FL 33401',
     ],
     [
@@ -309,8 +299,6 @@ $selected_work = [
         'image' => '/assets/images/work-industrious-brickell-gbp-1.jpg',
         'alt' => 'Google Business photo from Industrious Brickell Miami workspace',
         'website' => 'https://www.industriousoffice.com/',
-        'map_embed' => 'https://maps.google.com/maps?q=Industrious,+1111+Brickell+Avenue,+Miami,+FL+33131&z=17&output=embed',
-        'map_label' => 'Industrious — Brickell Miami',
         'address' => '1111 Brickell Avenue, Miami, FL 33131',
     ],
 ];

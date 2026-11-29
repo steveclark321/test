@@ -103,11 +103,6 @@ require_once __DIR__ . '/includes/site-config.php';
           <?php if (!empty($work['address'])): ?>
           <p class="form-hint"><?= htmlspecialchars($work['address'], ENT_QUOTES, 'UTF-8') ?></p>
           <?php endif; ?>
-          <?php if (!empty($work['map_embed'])): ?>
-          <div class="work-card-map">
-            <iframe title="<?= htmlspecialchars($work['client'] . ' Google Map', ENT_QUOTES, 'UTF-8') ?>" src="<?= htmlspecialchars($work['map_embed'], ENT_QUOTES, 'UTF-8') ?>" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-          </div>
-          <?php endif; ?>
           <?php if (!empty($work['gallery_images']) && count($work['gallery_images']) > 1): ?>
           <div class="work-card-photos">
             <?php foreach ($work['gallery_images'] as $photo): ?>
@@ -117,7 +112,7 @@ require_once __DIR__ . '/includes/site-config.php';
           <?php endif; ?>
 
           <?php if (!empty($work['website'])): ?>
-          <p><a class="text-link" href="<?= htmlspecialchars($work['website'], ENT_QUOTES, 'UTF-8') ?>" target="_blank" rel="noopener">Visit client website</a></p>
+          <p style="margin-top:auto;padding-top:1rem;"><a class="btn btn-outline-dark btn-sm" href="<?= htmlspecialchars($work['website'], ENT_QUOTES, 'UTF-8') ?>" target="_blank" rel="noopener">Visit <?= htmlspecialchars($work['client'], ENT_QUOTES, 'UTF-8') ?> website</a></p>
           <?php endif; ?>
         </div>
       </article>
