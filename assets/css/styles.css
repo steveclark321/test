@@ -107,6 +107,8 @@ ul { margin: 0; padding: 0; list-style: none; }
   letter-spacing: .04em;
   color: var(--white);
   line-height: 1.2;
+  text-align: center;
+  justify-content: center;
 }
 .primary-nav .nav-cta .btn:hover,
 .primary-nav a.btn:hover {
