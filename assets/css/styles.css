@@ -343,9 +343,10 @@ ul { margin: 0; padding: 0; list-style: none; }
   .grid-2.reverse .copy, .service-block:nth-child(even) .service-block-media { order: 0; }
   .nav-toggle { display: inline-block; }
   .primary-nav {
-    position: fixed; inset: var(--header-h) 0 auto 0; background: var(--navy);
-    border-bottom: 1px solid rgba(255,255,255,.08); padding: 1rem 1.25rem 1.25rem;
-    transform: translateY(-120%); opacity: 0; pointer-events: none; transition: .3s var(--ease);
+    position: fixed; top: var(--header-h); left: 0; right: 0; bottom: 0;
+    background: var(--navy); border-bottom: 1px solid rgba(255,255,255,.08);
+    padding: 1rem 1.25rem 1.5rem; overflow-y: auto;
+    transform: translateY(-8px); opacity: 0; pointer-events: none; transition: .3s var(--ease);
   }
   .primary-nav.is-open { transform: none; opacity: 1; pointer-events: auto; }
   .primary-nav ul { flex-direction: column; align-items: stretch; gap: .35rem; }
