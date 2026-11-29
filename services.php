@@ -19,7 +19,7 @@ require_once __DIR__ . '/includes/site-config.php';
 
 <section class="section">
   <div class="container">
-    <p class="lead reveal" style="max-width:44rem;margin-bottom:2rem;">KEANE BUILDER CONSULTING LLC supports clients across the following consulting areas. Descriptions can be refined as your specific project needs come into focus.</p>
+    <p class="lead reveal" style="max-width:44rem;margin-bottom:2rem;">KEANE BUILDER CONSULTING LLC supports clients across the following consulting areas. Share your project details and we will help determine where to begin.</p>
     <?php foreach ($services as $service): ?>
       <article class="service-block reveal" id="<?= htmlspecialchars($service['id'], ENT_QUOTES, 'UTF-8') ?>">
         <div class="service-block-media">
