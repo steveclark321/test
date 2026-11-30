@@ -231,7 +231,6 @@ $selected_work = [
         'summary' => 'Construction and consulting support for TLC Engineering Solutions in Orlando.',
         'image' => '/assets/images/work-tlc-gbp-1.jpg',
         'alt' => 'TLC Engineering Solutions construction project in Orlando',
-        'website' => 'https://tlc-engineers.com/',
         'address' => '255 S Orange Ave, Suite 1600, Orlando, FL 32801',
         'gallery_images' => [
             ['src' => '/assets/images/work-tlc-gbp-1.jpg', 'alt' => 'TLC Engineering Solutions construction project'],
@@ -246,7 +245,6 @@ $selected_work = [
         'summary' => 'Selected construction and consulting support for Industrious Downtown Orlando.',
         'image' => '/assets/images/work-industrious-gbp-1.jpg',
         'alt' => 'Industrious building exterior at 300 S Orange Avenue Orlando',
-        'website' => 'https://www.industriousoffice.com/locations/300-s-orange-avenue-suite-1000',
         'address' => '300 S Orange Avenue, Suite 1000, Orlando, FL 32801',
         'gallery_images' => [
             ['src' => '/assets/images/work-industrious-gbp-1.jpg', 'alt' => 'Industrious Orlando building exterior'],
@@ -260,7 +258,6 @@ $selected_work = [
         'summary' => 'Consulting and project support for Spectrum Solar Power solar installations in Florida.',
         'image' => '/assets/images/work-spectrum-gbp-1.jpg',
         'alt' => 'Spectrum Solar Power residential solar installation',
-        'website' => 'https://www.spectrumsolarpower.com/',
         'address' => '121 South Orange Avenue, Suite 1500, Orlando, FL 32801',
         'gallery_images' => [
             ['src' => '/assets/images/work-spectrum-gbp-1.jpg', 'alt' => 'Spectrum Solar Power solar roof installation'],
@@ -274,7 +271,6 @@ $selected_work = [
         'summary' => 'Construction and consulting support for Acrisure Mortgage, LLC in Orlando.',
         'image' => '/assets/images/work-acrisure-gbp-1.jpg',
         'alt' => 'Acrisure Mortgage Orlando commercial building',
-        'website' => 'https://acrisuremortgage.com/',
         'address' => '189 S Orange Ave, Suite 970, Orlando, FL 32801',
         'gallery_images' => [
             ['src' => '/assets/images/work-acrisure-gbp-1.jpg', 'alt' => 'Acrisure Mortgage commercial building'],
@@ -288,7 +284,6 @@ $selected_work = [
         'summary' => 'Additional Florida support for Industrious West Palm Beach.',
         'image' => '/assets/images/work-industrious-wpb-gbp-1.jpg',
         'alt' => 'Industrious West Palm Beach building exterior',
-        'website' => 'https://www.industriousoffice.com/',
         'address' => '222 Lakeview Ave, West Palm Beach, FL 33401',
     ],
     [
@@ -298,7 +293,6 @@ $selected_work = [
         'summary' => 'Florida commercial consulting support for Industrious Brickell in Miami.',
         'image' => '/assets/images/work-industrious-brickell-gbp-1.jpg',
         'alt' => 'Industrious Brickell Miami workspace',
-        'website' => 'https://www.industriousoffice.com/',
         'address' => '1111 Brickell Avenue, Miami, FL 33131',
     ],
 ];
