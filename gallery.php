@@ -25,7 +25,7 @@ require_once __DIR__ . '/includes/site-config.php';
     <div class="section-head reveal">
       <p class="eyebrow">Selected Work</p>
       <h2>Featured Florida Partners</h2>
-      <p class="lead">Photos from each partner's Google Business Profile.</p>
+      <p class="lead">Selected Florida partners — open each client website for more.</p>
     </div>
     <div class="work-grid">
       <?php foreach ($selected_work as $work): ?>
