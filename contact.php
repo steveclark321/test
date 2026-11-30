@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Contact | Construction Consulting Lake Worth FL';
-$page_description = 'Contact KEANE BUILDER CONSULTING LLC in Lake Worth, Florida for building and construction consulting. Call (728) 231-1659 or email info@keanebuilderconsulting.com.';
+$page_description = 'Contact KEANE BUILDER CONSULTING LLC in Lake Worth, Florida for building and construction consulting. Call (728) 231-1659 or email info@keanebuilder.com.';
 $page_keywords = 'contact construction consulting Lake Worth FL, building consulting Florida, KEANE BUILDER CONSULTING LLC contact';
 $current_page = 'contact';
 $canonical_path = '/contact';
@@ -38,7 +38,7 @@ require __DIR__ . '/includes/header.php';
           </li>
           <li>
             <strong>Email</strong>
-            <a href="mailto:info@keanebuilderconsulting.com">info@keanebuilderconsulting.com</a>
+            <a href="mailto:info@keanebuilder.com">info@keanebuilder.com</a>
           </li>
         </ul>
         <div class="map-embed" style="margin-top:1rem;">
@@ -78,7 +78,7 @@ require __DIR__ . '/includes/header.php';
             </div>
             <div class="form-actions">
               <button class="btn btn-copper" type="submit">Send Message</button>
-              <p class="form-hint">Messages are delivered to info@keanebuilderconsulting.com.</p>
+              <p class="form-hint">Messages are delivered to info@keanebuilder.com.</p>
             </div>
           </div>
         </form>

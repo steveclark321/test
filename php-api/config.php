@@ -1,7 +1,7 @@
 <?php
 return [
-    'notification_email' => 'info@keanebuilderconsulting.com',
-    'from_email' => 'noreply@keanebuilderconsulting.com',
+    'notification_email' => 'info@keanebuilder.com',
+    'from_email' => 'noreply@keanebuilder.com',
     'from_name' => 'KEANE BUILDER CONSULTING LLC Website',
     'save_submissions' => true,
     'send_email' => true,

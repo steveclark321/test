@@ -17,7 +17,7 @@ Premium corporate website for KEANE BUILDER CONSULTING LLC — building and cons
 
 Upload the repository contents to `public_html`. Apache + PHP required for clean URLs and form endpoints.
 
-Configure optional settings in `php-api/config.php` (mail / webhook). Forms deliver to `info@keanebuilderconsulting.com`.
+Configure optional settings in `php-api/config.php` (mail / webhook). Forms deliver to `info@keanebuilder.com`.
 
 Local preview:
 
@@ -35,7 +35,7 @@ npm run build
 
 Serverless form handlers live in `/api`. Optional environment variables:
 
-- `CONTACT_EMAIL` (default: info@keanebuilderconsulting.com)
+- `CONTACT_EMAIL` (default: info@keanebuilder.com)
 - `RESEND_API_KEY` / `FROM_EMAIL` for Resend delivery
 - Without Resend, delivery uses FormSubmit (confirm the activation email once)
 

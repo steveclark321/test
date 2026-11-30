@@ -29,6 +29,6 @@ $lines = ["New project enquiry from the KEANE BUILDER CONSULTING LLC website.", 
 foreach ($fields as $key => $meta) $lines[] = $meta['label'] . ': ' . ($clean[$key] !== '' ? $clean[$key] : '—');
 $emailSent = kbc_send_notification('Project Enquiry — ' . $clean['full_name'], implode("\n", $lines), ['name' => $clean['full_name'], 'email' => $clean['email']]);
 if (!$emailSent) {
-    kbc_json_response(false, 'Unable to process your enquiry right now. Please email info@keanebuilderconsulting.com.', 500);
+    kbc_json_response(false, 'Unable to process your enquiry right now. Please email info@keanebuilder.com.', 500);
 }
 kbc_json_response(true, 'Thank you. Your project enquiry has been submitted. We will follow up shortly.');
