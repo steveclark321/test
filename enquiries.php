@@ -23,7 +23,7 @@ require __DIR__ . '/includes/header.php';
   <div class="container" style="max-width:920px;">
     <div class="form-panel reveal">
       <h2 style="margin-bottom:.35rem;">Project Enquiry Form</h2>
-      <p class="form-hint" style="margin-bottom:1.5rem;">Submissions are delivered to info@keanebuilderconsulting.com. Accurate details help us respond more effectively.</p>
+      <p class="form-hint" style="margin-bottom:1.5rem;">Submissions are delivered to info@keanebuilder.com. Accurate details help us respond more effectively.</p>
       <form id="enquiry-form" action="/api/enquiry" method="post" data-ajax="true" novalidate>
         <div class="form-grid">
           <div class="form-group">
@@ -96,7 +96,7 @@ require __DIR__ . '/includes/header.php';
 
 <section class="section-sm">
   <div class="container" style="text-align:center;">
-    <p>Prefer to call or email? Reach us at <a href="tel:+17282311659">(728) 231-1659</a> or <a href="mailto:info@keanebuilderconsulting.com">info@keanebuilderconsulting.com</a>.</p>
+    <p>Prefer to call or email? Reach us at <a href="tel:+17282311659">(728) 231-1659</a> or <a href="mailto:info@keanebuilder.com">info@keanebuilder.com</a>.</p>
   </div>
 </section>
 

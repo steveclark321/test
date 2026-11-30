@@ -35,9 +35,9 @@ require __DIR__ . '/includes/header.php';
     <p>This website uses essential cookies and similar browser storage to operate the site and remember cookie preferences. We do not use advertising cookies. Third-party services used to display fonts or maps may set their own cookies according to their policies.</p>
     <p>You can clear or block cookies in your browser settings. Doing so may affect some website features. Cookie preference choices made through our consent notice are stored locally on your device.</p>
     <h2>6. Your Choices</h2>
-    <p>You may request access to, correction of, or deletion of personal information you have provided, subject to legal and operational requirements, by emailing <a href="mailto:info@keanebuilderconsulting.com">info@keanebuilderconsulting.com</a>.</p>
+    <p>You may request access to, correction of, or deletion of personal information you have provided, subject to legal and operational requirements, by emailing <a href="mailto:info@keanebuilder.com">info@keanebuilder.com</a>.</p>
     <h2>7. Contact</h2>
-    <p>KEANE BUILDER CONSULTING LLC<br>3080 Buccaneer Road<br>Lake Worth, FL 33462<br>Phone: <a href="tel:+17282311659">(728) 231-1659</a><br>Email: <a href="mailto:info@keanebuilderconsulting.com">info@keanebuilderconsulting.com</a></p>
+    <p>KEANE BUILDER CONSULTING LLC<br>3080 Buccaneer Road<br>Lake Worth, FL 33462<br>Phone: <a href="tel:+17282311659">(728) 231-1659</a><br>Email: <a href="mailto:info@keanebuilder.com">info@keanebuilder.com</a></p>
   </div>
 </section>
 

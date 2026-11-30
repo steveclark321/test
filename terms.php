@@ -36,7 +36,7 @@ require __DIR__ . '/includes/header.php';
     <h2>6. Governing Law</h2>
     <p>These Terms are governed by the laws of the State of Florida.</p>
     <h2>7. Contact</h2>
-    <p>KEANE BUILDER CONSULTING LLC<br>3080 Buccaneer Road<br>Lake Worth, FL 33462<br>Phone: <a href="tel:+17282311659">(728) 231-1659</a><br><a href="mailto:info@keanebuilderconsulting.com">info@keanebuilderconsulting.com</a></p>
+    <p>KEANE BUILDER CONSULTING LLC<br>3080 Buccaneer Road<br>Lake Worth, FL 33462<br>Phone: <a href="tel:+17282311659">(728) 231-1659</a><br><a href="mailto:info@keanebuilder.com">info@keanebuilder.com</a></p>
   </div>
 </section>
 

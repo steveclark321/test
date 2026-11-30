@@ -1,5 +1,5 @@
 
-const CONTACT_EMAIL = process.env.CONTACT_EMAIL || 'info@keanebuilderconsulting.com';
+const CONTACT_EMAIL = process.env.CONTACT_EMAIL || 'info@keanebuilder.com';
 function json(res, status, body) {
   res.statusCode = status;
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
@@ -69,6 +69,6 @@ module.exports = async function handler(req, res) {
     return json(res, 200, { success: true, message: 'Thank you. Your project enquiry has been submitted. We will follow up shortly.' });
   } catch (err) {
     console.error(err);
-    return json(res, 500, { success: false, message: 'Unable to process your enquiry right now. Please email info@keanebuilderconsulting.com.' });
+    return json(res, 500, { success: false, message: 'Unable to process your enquiry right now. Please email info@keanebuilder.com.' });
   }
 };
